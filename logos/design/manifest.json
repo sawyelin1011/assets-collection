@@ -1,0 +1,558 @@
+{
+  "name": "Design & Creative",
+  "description": "69 brand icons — Design & Creative",
+  "icons": {
+    "adobe": {
+      "name": "Adobe",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-aero": {
+      "name": "Adobe Aero",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-after-effects": {
+      "name": "Adobe After Effects",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-animate": {
+      "name": "Adobe Animate",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-capture": {
+      "name": "Adobe Capture",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-dreamweaver": {
+      "name": "Adobe Dreamweaver",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-fonts": {
+      "name": "Adobe Fonts",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-fresco": {
+      "name": "Adobe Fresco",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-illustrator": {
+      "name": "Adobe Illustrator",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-incopy": {
+      "name": "Adobe Incopy",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-indesign": {
+      "name": "Adobe Indesign",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-lightroom": {
+      "name": "Adobe Lightroom",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-photoshop": {
+      "name": "Adobe Photoshop",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-premiere": {
+      "name": "Adobe Premiere",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-stock": {
+      "name": "Adobe Stock",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "adobe-xd": {
+      "name": "Adobe Xd",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "affinity-designer": {
+      "name": "Affinity Designer",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "atomic": {
+      "name": "Atomic",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "axure": {
+      "name": "Axure",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "behance": {
+      "name": "Behance",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "blender": {
+      "name": "Blender",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "blocs": {
+      "name": "Blocs",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "builder-io": {
+      "name": "Builder Io",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "canva": {
+      "name": "Canva",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "cloudcraft": {
+      "name": "Cloudcraft",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "codrops": {
+      "name": "Codrops",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "designernews": {
+      "name": "Designernews",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "deviantart": {
+      "name": "Deviantart",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "dribbble": {
+      "name": "Dribbble",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "eraser": {
+      "name": "Eraser",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "excalidraw": {
+      "name": "Excalidraw",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "figma": {
+      "name": "Figma",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "font-awesome": {
+      "name": "Font Awesome",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "fontfolio": {
+      "name": "Fontfolio",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "framed": {
+      "name": "Framed",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "framer": {
+      "name": "Framer",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "gimp": {
+      "name": "Gimp",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "inkscape": {
+      "name": "Inkscape",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "invision": {
+      "name": "Invision",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "layers": {
+      "name": "Layers",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "lottiefiles": {
+      "name": "Lottiefiles",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "lottielab": {
+      "name": "Lottielab",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "lucid": {
+      "name": "Lucid",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "marvel": {
+      "name": "Marvel",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "microsoft-designer": {
+      "name": "Microsoft Designer",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "mockflow": {
+      "name": "Mockflow",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "origami": {
+      "name": "Origami",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "paper": {
+      "name": "Paper",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "penpot": {
+      "name": "Penpot",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "photopea": {
+      "name": "Photopea",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "pitch": {
+      "name": "Pitch",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "pixate": {
+      "name": "Pixate",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "pixelapse": {
+      "name": "Pixelapse",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "plasmic": {
+      "name": "Plasmic",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "precursor": {
+      "name": "Precursor",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "protoio": {
+      "name": "Protoio",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "prott": {
+      "name": "Prott",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "sketch": {
+      "name": "Sketch",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "sketchapp": {
+      "name": "Sketchapp",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "smashingmagazine": {
+      "name": "Smashingmagazine",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "substance-3d-designer": {
+      "name": "Substance 3d Designer",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "substance-3d-painter": {
+      "name": "Substance 3d Painter",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "substance-3d-sampler": {
+      "name": "Substance 3d Sampler",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "substance-3d-stager": {
+      "name": "Substance 3d Stager",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "svgator": {
+      "name": "Svgator",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "tldraw": {
+      "name": "Tldraw",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "webflow": {
+      "name": "Webflow",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "zeplin": {
+      "name": "Zeplin",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    },
+    "zeroheight": {
+      "name": "Zeroheight",
+      "keywords": [
+        "design",
+        "design",
+        "creative"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Upstream clone — do NOT commit (15k+ files, regenerable)
+logos-apps/
+
+# Node
+node_modules/

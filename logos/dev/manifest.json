@@ -1,0 +1,7251 @@
+{
+  "name": "Dev Tools, CI/CD & Testing",
+  "description": "805 brand icons — Dev Tools, CI/CD & Testing",
+  "icons": {
+    "30-seconds-of-code": {
+      "name": "30 Seconds Of Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "advent-of-code": {
+      "name": "Advent Of Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "aerogear": {
+      "name": "Aerogear",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "agentregistry": {
+      "name": "Agentregistry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "agola": {
+      "name": "Agola",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "airbrake": {
+      "name": "Airbrake",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "airship": {
+      "name": "Airship",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "akri": {
+      "name": "Akri",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "alacritty": {
+      "name": "Alacritty",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "alibaba-cloud-ahas": {
+      "name": "Alibaba Cloud Ahas",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "alibaba-cloud-application-real-time-service": {
+      "name": "Alibaba Cloud Application Real Time Service",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "alibaba-cloud-container-registry": {
+      "name": "Alibaba Cloud Container Registry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "alibaba-cloud-log-service": {
+      "name": "Alibaba Cloud Log Service",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "alibaba-fnf": {
+      "name": "Alibaba Fnf",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "amazon-cloudwatch": {
+      "name": "Amazon Cloudwatch",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "amazon-ecr": {
+      "name": "Amazon Ecr",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "amplication": {
+      "name": "Amplication",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ansible": {
+      "name": "Ansible",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "anteon": {
+      "name": "Anteon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache": {
+      "name": "Apache",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-activemq": {
+      "name": "Apache Activemq",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-airflow": {
+      "name": "Apache Airflow",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-answer": {
+      "name": "Apache Answer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-ant": {
+      "name": "Apache Ant",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-apex": {
+      "name": "Apache Apex",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-arrow": {
+      "name": "Apache Arrow",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-avro": {
+      "name": "Apache Avro",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-batik": {
+      "name": "Apache Batik",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-beam": {
+      "name": "Apache Beam",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-calcite": {
+      "name": "Apache Calcite",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-camel": {
+      "name": "Apache Camel",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-carbondata": {
+      "name": "Apache Carbondata",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-cassandra": {
+      "name": "Apache Cassandra",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-cloudstack": {
+      "name": "Apache Cloudstack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-cordova": {
+      "name": "Apache Cordova",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-couchdb": {
+      "name": "Apache Couchdb",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-dolphinscheduler": {
+      "name": "Apache Dolphinscheduler",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-doris": {
+      "name": "Apache Doris",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-druid": {
+      "name": "Apache Druid",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-echarts": {
+      "name": "Apache Echarts",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-freemarker": {
+      "name": "Apache Freemarker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-groovy": {
+      "name": "Apache Groovy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-guacamole": {
+      "name": "Apache Guacamole",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-hadoop": {
+      "name": "Apache Hadoop",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-hbase": {
+      "name": "Apache Hbase",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-heron": {
+      "name": "Apache Heron",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-hive": {
+      "name": "Apache Hive",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-iceberg": {
+      "name": "Apache Iceberg",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-jena": {
+      "name": "Apache Jena",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-jmeter": {
+      "name": "Apache Jmeter",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-kafka": {
+      "name": "Apache Kafka",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-kudu": {
+      "name": "Apache Kudu",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-kylin": {
+      "name": "Apache Kylin",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-lucene": {
+      "name": "Apache Lucene",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-maven": {
+      "name": "Apache Maven",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-mesos": {
+      "name": "Apache Mesos",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-netbeans-ide": {
+      "name": "Apache Netbeans Ide",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-nifi": {
+      "name": "Apache Nifi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-openoffice": {
+      "name": "Apache Openoffice",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-openwhisk": {
+      "name": "Apache Openwhisk",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-orc": {
+      "name": "Apache Orc",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-parquet": {
+      "name": "Apache Parquet",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-pdfbox": {
+      "name": "Apache Pdfbox",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-pig": {
+      "name": "Apache Pig",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-poi": {
+      "name": "Apache Poi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-pulsar": {
+      "name": "Apache Pulsar",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-rocketmq": {
+      "name": "Apache Rocketmq",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-solr": {
+      "name": "Apache Solr",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-storm": {
+      "name": "Apache Storm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-struts": {
+      "name": "Apache Struts",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-subversion": {
+      "name": "Apache Subversion",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-tika": {
+      "name": "Apache Tika",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-tika-binary": {
+      "name": "Apache Tika Binary",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-tomcat": {
+      "name": "Apache Tomcat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apache-zookeeper": {
+      "name": "Apache Zookeeper",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apiary": {
+      "name": "Apiary",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apidog": {
+      "name": "Apidog",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apigee": {
+      "name": "Apigee",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apitools": {
+      "name": "Apitools",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apollo-1": {
+      "name": "Apollo 1",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appcelerator": {
+      "name": "Appcelerator",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appcenter": {
+      "name": "Appcenter",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appcircle": {
+      "name": "Appcircle",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appcode": {
+      "name": "Appcode",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appdynamics": {
+      "name": "Appdynamics",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apphub": {
+      "name": "Apphub",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appium": {
+      "name": "Appium",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "applications-manager": {
+      "name": "Applications Manager",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "applitools": {
+      "name": "Applitools",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appmaker": {
+      "name": "Appmaker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "apportable": {
+      "name": "Apportable",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appsignal": {
+      "name": "Appsignal",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "appveyor": {
+      "name": "Appveyor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "architect": {
+      "name": "Architect",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "argo": {
+      "name": "Argo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "armory": {
+      "name": "Armory",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "asciidoctor": {
+      "name": "Asciidoctor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "aspecto": {
+      "name": "Aspecto",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "assembla": {
+      "name": "Assembla",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "async-api": {
+      "name": "Async Api",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "aternity": {
+      "name": "Aternity",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "atom": {
+      "name": "Atom",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "autocode": {
+      "name": "Autocode",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ava": {
+      "name": "Ava",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "azure-kubernetes-services": {
+      "name": "Azure Kubernetes Services",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "azure-monitor": {
+      "name": "Azure Monitor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "azure-pipelines": {
+      "name": "Azure Pipelines",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "azure-registry": {
+      "name": "Azure Registry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "babel": {
+      "name": "Babel",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bamboo": {
+      "name": "Bamboo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bash": {
+      "name": "Bash",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "beats": {
+      "name": "Beats",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bigpanda": {
+      "name": "Bigpanda",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "biomejs": {
+      "name": "Biomejs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bitbar": {
+      "name": "Bitbar",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bitbucket": {
+      "name": "Bitbucket",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bitnami": {
+      "name": "Bitnami",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bitrise": {
+      "name": "Bitrise",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "blue-matador": {
+      "name": "Blue Matador",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bosun": {
+      "name": "Bosun",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "botkube": {
+      "name": "Botkube",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bower": {
+      "name": "Bower",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "brackets": {
+      "name": "Brackets",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "brigade": {
+      "name": "Brigade",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "broccoli": {
+      "name": "Broccoli",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "brotli": {
+      "name": "Brotli",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "browserify": {
+      "name": "Browserify",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "browserling": {
+      "name": "Browserling",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "browserslist": {
+      "name": "Browserslist",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "browserstack": {
+      "name": "Browserstack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "browsersync": {
+      "name": "Browsersync",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "brunch": {
+      "name": "Brunch",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bub": {
+      "name": "Bub",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "buck": {
+      "name": "Buck",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bucket": {
+      "name": "Bucket",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bucketeer": {
+      "name": "Bucketeer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "buddy": {
+      "name": "Buddy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bugherd": {
+      "name": "Bugherd",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bugsee": {
+      "name": "Bugsee",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bugsnag": {
+      "name": "Bugsnag",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "buildkite": {
+      "name": "Buildkite",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "buildpacks": {
+      "name": "Buildpacks",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bunnyshell": {
+      "name": "Bunnyshell",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "bytebase": {
+      "name": "Bytebase",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cachet": {
+      "name": "Cachet",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "caddy": {
+      "name": "Caddy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cadenceworkflow": {
+      "name": "Cadenceworkflow",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "calibre": {
+      "name": "Calibre",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cape": {
+      "name": "Cape",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "capistrano": {
+      "name": "Capistrano",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "carbide": {
+      "name": "Carbide",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cartographer": {
+      "name": "Cartographer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "carvel": {
+      "name": "Carvel",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cdk8s": {
+      "name": "Cdk8s",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chai": {
+      "name": "Chai",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chalk": {
+      "name": "Chalk",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chaos-mesh": {
+      "name": "Chaos Mesh",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chaos-meta": {
+      "name": "Chaos Meta",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chaosblade": {
+      "name": "Chaosblade",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chaoskube": {
+      "name": "Chaoskube",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chaterm": {
+      "name": "Chaterm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chef": {
+      "name": "Chef",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chef-habitat": {
+      "name": "Chef Habitat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chef-infra": {
+      "name": "Chef Infra",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "chromatic": {
+      "name": "Chromatic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "circleci": {
+      "name": "Circleci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cirrus": {
+      "name": "Cirrus",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cirrus-ci": {
+      "name": "Cirrus Ci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "claude-code": {
+      "name": "Claude Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "clickdeploy": {
+      "name": "Clickdeploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "clion": {
+      "name": "Clion",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloud-custodian": {
+      "name": "Cloud Custodian",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloud9": {
+      "name": "Cloud9",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudark-kubeplus": {
+      "name": "Cloudark Kubeplus",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudfoundry-bosh": {
+      "name": "Cloudfoundry Bosh",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudhealth": {
+      "name": "Cloudhealth",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudify": {
+      "name": "Cloudify",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudpilot-ai": {
+      "name": "Cloudpilot Ai",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudtty": {
+      "name": "Cloudtty",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cloudwise-synthetic-monitoring": {
+      "name": "Cloudwise Synthetic Monitoring",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cocoapods": {
+      "name": "Cocoapods",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codacy": {
+      "name": "Codacy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "code-blocks": {
+      "name": "Code Blocks",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codebase": {
+      "name": "Codebase",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codebeat": {
+      "name": "Codebeat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codeberg": {
+      "name": "Codeberg",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codeception": {
+      "name": "Codeception",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codeclimate": {
+      "name": "Codeclimate",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codecov": {
+      "name": "Codecov",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codefactor": {
+      "name": "Codefactor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codefresh": {
+      "name": "Codefresh",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codepen": {
+      "name": "Codepen",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codepicnic": {
+      "name": "Codepicnic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codepush": {
+      "name": "Codepush",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codersrank": {
+      "name": "Codersrank",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "coderwall": {
+      "name": "Coderwall",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codesandbox": {
+      "name": "Codesandbox",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codeschool": {
+      "name": "Codeschool",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codesee": {
+      "name": "Codesee",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codeship": {
+      "name": "Codeship",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codezero": {
+      "name": "Codezero",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codio": {
+      "name": "Codio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "codium": {
+      "name": "Codium",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "commitizen": {
+      "name": "Commitizen",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "compose": {
+      "name": "Compose",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "composer": {
+      "name": "Composer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "conan-io": {
+      "name": "Conan Io",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "concourse": {
+      "name": "Concourse",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "conda": {
+      "name": "Conda",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "consul": {
+      "name": "Consul",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "coroot": {
+      "name": "Coroot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cortex": {
+      "name": "Cortex",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "couler": {
+      "name": "Couler",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "coveralls": {
+      "name": "Coveralls",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "coverity": {
+      "name": "Coverity",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "crashlytics": {
+      "name": "Crashlytics",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "crittercism": {
+      "name": "Crittercism",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cross-browser-testing": {
+      "name": "Cross Browser Testing",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "crossbrowsertesting": {
+      "name": "Crossbrowsertesting",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "crossplane": {
+      "name": "Crossplane",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "crucible": {
+      "name": "Crucible",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cucumber": {
+      "name": "Cucumber",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "curl": {
+      "name": "Curl",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cursor": {
+      "name": "Cursor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cyclops": {
+      "name": "Cyclops",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "cypress": {
+      "name": "Cypress",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dalec": {
+      "name": "Dalec",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dapr": {
+      "name": "Dapr",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dat": {
+      "name": "Dat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "datadog": {
+      "name": "Datadog",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "datagrip": {
+      "name": "Datagrip",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dataset": {
+      "name": "Dataset",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dataspell": {
+      "name": "Dataspell",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "daytona": {
+      "name": "Daytona",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "deno-deploy": {
+      "name": "Deno Deploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dependabot": {
+      "name": "Dependabot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dependencyci": {
+      "name": "Dependencyci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "deploy": {
+      "name": "Deploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "deploy-hub": {
+      "name": "Deploy Hub",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "deployhq": {
+      "name": "Deployhq",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "deppbot": {
+      "name": "Deppbot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "devcycle": {
+      "name": "Devcycle",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "devfile": {
+      "name": "Devfile",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "devspace": {
+      "name": "Devspace",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "devstream": {
+      "name": "Devstream",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dimer": {
+      "name": "Dimer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "distelli": {
+      "name": "Distelli",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "distrsh": {
+      "name": "Distrsh",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dockbit": {
+      "name": "Dockbit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docker": {
+      "name": "Docker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docker-compose": {
+      "name": "Docker Compose",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docker-engine": {
+      "name": "Docker Engine",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docker-mailserver": {
+      "name": "Docker Mailserver",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docker-moby": {
+      "name": "Docker Moby",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docker-volume-backup": {
+      "name": "Docker Volume Backup",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dockerizalo": {
+      "name": "Dockerizalo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "docusaurus": {
+      "name": "Docusaurus",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "domain-monitor": {
+      "name": "Domain Monitor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dotenv": {
+      "name": "Dotenv",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dovecot": {
+      "name": "Dovecot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dragonfly": {
+      "name": "Dragonfly",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "drawio": {
+      "name": "Drawio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dreamfactory": {
+      "name": "Dreamfactory",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "drone": {
+      "name": "Drone",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "drools": {
+      "name": "Drools",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dxo2-by-broadcom": {
+      "name": "Dxo2 By Broadcom",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "dynatrace": {
+      "name": "Dynatrace",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "easeagent": {
+      "name": "Easeagent",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "eclipse": {
+      "name": "Eclipse",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "editorconfig": {
+      "name": "Editorconfig",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "elastic-apm": {
+      "name": "Elastic Apm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "elastiflow-mermin": {
+      "name": "Elastiflow Mermin",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "emacs": {
+      "name": "Emacs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "emacs-classic": {
+      "name": "Emacs Classic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "embedly": {
+      "name": "Embedly",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "emmet": {
+      "name": "Emmet",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "envoy": {
+      "name": "Envoy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "envoyer": {
+      "name": "Envoyer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "envoyproxy": {
+      "name": "Envoyproxy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "epsagon": {
+      "name": "Epsagon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "esbuild": {
+      "name": "Esbuild",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "esdoc": {
+      "name": "Esdoc",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "eslint": {
+      "name": "Eslint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "eslint-old": {
+      "name": "Eslint Old",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "etcd": {
+      "name": "Etcd",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "eventsentry": {
+      "name": "Eventsentry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fabric": {
+      "name": "Fabric",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fabric-io": {
+      "name": "Fabric Io",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fabric8-kubernetes-client": {
+      "name": "Fabric8 Kubernetes Client",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "faker": {
+      "name": "Faker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "falcon": {
+      "name": "Falcon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fastlane": {
+      "name": "Fastlane",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "featurehub": {
+      "name": "Featurehub",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "flagger": {
+      "name": "Flagger",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "flagsmith": {
+      "name": "Flagsmith",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "flipt": {
+      "name": "Flipt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "floodio": {
+      "name": "Floodio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "flow": {
+      "name": "Flow",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "flowmill": {
+      "name": "Flowmill",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fogbugz": {
+      "name": "Fogbugz",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fonio": {
+      "name": "Fonio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "foreman": {
+      "name": "Foreman",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "foresight": {
+      "name": "Foresight",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "forest": {
+      "name": "Forest",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "forestadmin": {
+      "name": "Forestadmin",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "forever": {
+      "name": "Forever",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "formkeep": {
+      "name": "Formkeep",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "fortio": {
+      "name": "Fortio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gaugeio": {
+      "name": "Gaugeio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gefyra": {
+      "name": "Gefyra",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ghostty": {
+      "name": "Ghostty",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git": {
+      "name": "Git",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git-extensions": {
+      "name": "Git Extensions",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git-for-windows": {
+      "name": "Git For Windows",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git-lfs": {
+      "name": "Git Lfs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git-pages": {
+      "name": "Git Pages",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git-scm": {
+      "name": "Git Scm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "git-tower": {
+      "name": "Git Tower",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitboard": {
+      "name": "Gitboard",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitbook": {
+      "name": "Gitbook",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitea": {
+      "name": "Gitea",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "github": {
+      "name": "Github",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "github-actions": {
+      "name": "Github Actions",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "github-octocat": {
+      "name": "Github Octocat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "github-release-monitor": {
+      "name": "Github Release Monitor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitkraken": {
+      "name": "Gitkraken",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitlab": {
+      "name": "Gitlab",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitness": {
+      "name": "Gitness",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitpod": {
+      "name": "Gitpod",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gitup": {
+      "name": "Gitup",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "glint": {
+      "name": "Glint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "glitch": {
+      "name": "Glitch",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gocd": {
+      "name": "Gocd",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gocrane": {
+      "name": "Gocrane",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gofeatureflag": {
+      "name": "Gofeatureflag",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "goland": {
+      "name": "Goland",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gomix": {
+      "name": "Gomix",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gonzo": {
+      "name": "Gonzo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "google-cloud-build": {
+      "name": "Google Cloud Build",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "google-container-registry": {
+      "name": "Google Container Registry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "google-summer-of-code": {
+      "name": "Google Summer Of Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "goose": {
+      "name": "Goose",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gradle": {
+      "name": "Gradle",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "grafana": {
+      "name": "Grafana",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "grafana-loki": {
+      "name": "Grafana Loki",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "grafana-mimir": {
+      "name": "Grafana Mimir",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "grafana-pyroscope": {
+      "name": "Grafana Pyroscope",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "grafana-tempo": {
+      "name": "Grafana Tempo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "granulate": {
+      "name": "Granulate",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "graylog": {
+      "name": "Graylog",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "growth-book": {
+      "name": "Growth Book",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "grunt": {
+      "name": "Grunt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "guacamole": {
+      "name": "Guacamole",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "guance-cloud": {
+      "name": "Guance Cloud",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gulp": {
+      "name": "Gulp",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "gunicorn": {
+      "name": "Gunicorn",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "harness": {
+      "name": "Harness",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "harrow": {
+      "name": "Harrow",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "helios": {
+      "name": "Helios",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "helm": {
+      "name": "Helm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "helmwave": {
+      "name": "Helmwave",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "hertzbeat": {
+      "name": "Hertzbeat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "holmesgpt": {
+      "name": "Holmesgpt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "homebrew": {
+      "name": "Homebrew",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "honeybadger": {
+      "name": "Honeybadger",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "hoppscotch": {
+      "name": "Hoppscotch",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "hosted-graphite": {
+      "name": "Hosted Graphite",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "houndci": {
+      "name": "Houndci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "httpie": {
+      "name": "Httpie",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "huatuo": {
+      "name": "Huatuo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "hubble-rgb": {
+      "name": "Hubble Rgb",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "hyper": {
+      "name": "Hyper",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "hyscale": {
+      "name": "Hyscale",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ibm-cloud-container-registry": {
+      "name": "Ibm Cloud Container Registry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "idem-project": {
+      "name": "Idem Project",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "imagemin": {
+      "name": "Imagemin",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "incident": {
+      "name": "Incident",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "infer": {
+      "name": "Infer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "infracost": {
+      "name": "Infracost",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "insomnia": {
+      "name": "Insomnia",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "inspektor-gadget": {
+      "name": "Inspektor Gadget",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "intellij-idea": {
+      "name": "Intellij Idea",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "irondb": {
+      "name": "Irondb",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "itopia": {
+      "name": "Itopia",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "j-frog-artifactory": {
+      "name": "J Frog Artifactory",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jasmine": {
+      "name": "Jasmine",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jenkins": {
+      "name": "Jenkins",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jenkins-x": {
+      "name": "Jenkins X",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jest": {
+      "name": "Jest",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jetbrains": {
+      "name": "Jetbrains",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jetbrains-fleet": {
+      "name": "Jetbrains Fleet",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jetbrains-space": {
+      "name": "Jetbrains Space",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jfrog": {
+      "name": "Jfrog",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jreleaser": {
+      "name": "Jreleaser",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jsbin": {
+      "name": "Jsbin",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jscs": {
+      "name": "Jscs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jsdom": {
+      "name": "Jsdom",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jsfiddle": {
+      "name": "Jsfiddle",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jspm": {
+      "name": "Jspm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "jsr": {
+      "name": "Jsr",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "k-inv": {
+      "name": "K Inv",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "k6": {
+      "name": "K6",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "k8sgpt": {
+      "name": "K8sgpt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kagent": {
+      "name": "Kagent",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kairos": {
+      "name": "Kairos",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kallithea": {
+      "name": "Kallithea",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kaniko": {
+      "name": "Kaniko",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kapeta": {
+      "name": "Kapeta",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kapitan": {
+      "name": "Kapitan",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "karma": {
+      "name": "Karma",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "karpenter": {
+      "name": "Karpenter",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "katalon": {
+      "name": "Katalon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kcl": {
+      "name": "Kcl",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "keep": {
+      "name": "Keep",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kepler": {
+      "name": "Kepler",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "keploy": {
+      "name": "Keploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "keptn": {
+      "name": "Keptn",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "keymetrics": {
+      "name": "Keymetrics",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kiali": {
+      "name": "Kiali",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kibana": {
+      "name": "Kibana",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kiosk": {
+      "name": "Kiosk",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kite-kubernetes": {
+      "name": "Kite Kubernetes",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kitematic": {
+      "name": "Kitematic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kitops": {
+      "name": "Kitops",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kloudfuse": {
+      "name": "Kloudfuse",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ko": {
+      "name": "Ko",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kong": {
+      "name": "Kong",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "konveyor": {
+      "name": "Konveyor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kops": {
+      "name": "Kops",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kosko": {
+      "name": "Kosko",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kots": {
+      "name": "Kots",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kpt": {
+      "name": "Kpt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kratix": {
+      "name": "Kratix",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "krator": {
+      "name": "Krator",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "krkn": {
+      "name": "Krkn",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kruize": {
+      "name": "Kruize",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kube-burner": {
+      "name": "Kube Burner",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubean": {
+      "name": "Kubean",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubecost": {
+      "name": "Kubecost",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubectl-mcp-server": {
+      "name": "Kubectl Mcp Server",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubedl": {
+      "name": "Kubedl",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubefirst": {
+      "name": "Kubefirst",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubefwd": {
+      "name": "Kubefwd",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubeorbit": {
+      "name": "Kubeorbit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubereport": {
+      "name": "Kubereport",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kuberhealthy": {
+      "name": "Kuberhealthy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubernetes": {
+      "name": "Kubernetes",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubernetes-dashboard": {
+      "name": "Kubernetes Dashboard",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubeskoop": {
+      "name": "Kubeskoop",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubevela": {
+      "name": "Kubevela",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubevirt": {
+      "name": "Kubevirt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubevpn": {
+      "name": "Kubevpn",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kubezoo": {
+      "name": "Kubezoo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kudo": {
+      "name": "Kudo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kui": {
+      "name": "Kui",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kunobi": {
+      "name": "Kunobi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kusionstack": {
+      "name": "Kusionstack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "kustomer": {
+      "name": "Kustomer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "lagoon": {
+      "name": "Lagoon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "launchdarkly": {
+      "name": "Launchdarkly",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "launchkit": {
+      "name": "Launchkit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "lerna": {
+      "name": "Lerna",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "librato": {
+      "name": "Librato",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "librespeed": {
+      "name": "Librespeed",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "lighthouse": {
+      "name": "Lighthouse",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "lightstep": {
+      "name": "Lightstep",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "lighttpd": {
+      "name": "Lighttpd",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "lindb": {
+      "name": "Lindb",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "linux-kit": {
+      "name": "Linux Kit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "linuxcontainers": {
+      "name": "Linuxcontainers",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "liquibase": {
+      "name": "Liquibase",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "loader": {
+      "name": "Loader",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "logentries": {
+      "name": "Logentries",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "loggie": {
+      "name": "Loggie",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "logging-operator": {
+      "name": "Logging Operator",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "loggly": {
+      "name": "Loggly",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "logiq": {
+      "name": "Logiq",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "logmatic": {
+      "name": "Logmatic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "logstash": {
+      "name": "Logstash",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "logz-io": {
+      "name": "Logz Io",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "m3": {
+      "name": "M3",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "maas": {
+      "name": "Maas",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mackerel": {
+      "name": "Mackerel",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "madge": {
+      "name": "Madge",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "maestro": {
+      "name": "Maestro",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "maildeveloper": {
+      "name": "Maildeveloper",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "manage-iq": {
+      "name": "Manage Iq",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "manifoldjs": {
+      "name": "Manifoldjs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "manuscript": {
+      "name": "Manuscript",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "maven": {
+      "name": "Maven",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mercurial": {
+      "name": "Mercurial",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mergify": {
+      "name": "Mergify",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mermaid": {
+      "name": "Mermaid",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "meshinfra": {
+      "name": "Meshinfra",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "metal3": {
+      "name": "Metal3",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mia-platform": {
+      "name": "Mia Platform",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "microcks": {
+      "name": "Microcks",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "micrometer": {
+      "name": "Micrometer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mirrord": {
+      "name": "Mirrord",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mocha": {
+      "name": "Mocha",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "modelpack": {
+      "name": "Modelpack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "modernizr": {
+      "name": "Modernizr",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "monocle": {
+      "name": "Monocle",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "monokle": {
+      "name": "Monokle",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mozilla-monitor": {
+      "name": "Mozilla Monitor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mplat": {
+      "name": "Mplat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "mps": {
+      "name": "Mps",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "msw": {
+      "name": "Msw",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "neovim": {
+      "name": "Neovim",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "netbeans": {
+      "name": "Netbeans",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "netis": {
+      "name": "Netis",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "netobserv": {
+      "name": "Netobserv",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "netuitive": {
+      "name": "Netuitive",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "new-relic": {
+      "name": "New Relic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nexclipper": {
+      "name": "Nexclipper",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nginx": {
+      "name": "Nginx",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ngrok": {
+      "name": "Ngrok",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nightingale": {
+      "name": "Nightingale",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nightwatch": {
+      "name": "Nightwatch",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nmstate": {
+      "name": "Nmstate",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nocalhost": {
+      "name": "Nocalhost",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nodebots": {
+      "name": "Nodebots",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nodemon": {
+      "name": "Nodemon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nodesource": {
+      "name": "Nodesource",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "npm": {
+      "name": "Npm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "npm-2": {
+      "name": "Npm 2",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nuclide": {
+      "name": "Nuclide",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nuget": {
+      "name": "Nuget",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nvm": {
+      "name": "Nvm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "nx": {
+      "name": "Nx",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "oam": {
+      "name": "Oam",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "octopus-deploy": {
+      "name": "Octopus Deploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "okteto": {
+      "name": "Okteto",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "omni": {
+      "name": "Omni",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "omnistrate": {
+      "name": "Omnistrate",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opbeat": {
+      "name": "Opbeat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "open-tracing": {
+      "name": "Open Tracing",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openapi": {
+      "name": "Openapi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openchoreo": {
+      "name": "Openchoreo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opencores": {
+      "name": "Opencores",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openfeature": {
+      "name": "Openfeature",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opengitops": {
+      "name": "Opengitops",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openkruise": {
+      "name": "Openkruise",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openlit": {
+      "name": "Openlit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openllmetry": {
+      "name": "Openllmetry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openmetrics": {
+      "name": "Openmetrics",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openrun": {
+      "name": "Openrun",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openservicebrokerapi": {
+      "name": "Openservicebrokerapi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opentelemetry": {
+      "name": "Opentelemetry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opentsdb": {
+      "name": "Opentsdb",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "openyurt": {
+      "name": "Openyurt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "operator-framework": {
+      "name": "Operator Framework",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opsani": {
+      "name": "Opsani",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opsee": {
+      "name": "Opsee",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opsgenie": {
+      "name": "Opsgenie",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "opsmatic": {
+      "name": "Opsmatic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ortelius": {
+      "name": "Ortelius",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "otto": {
+      "name": "Otto",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "oxc": {
+      "name": "Oxc",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "oxc-dark": {
+      "name": "Oxc Dark",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "oxc-icon-dark": {
+      "name": "Oxc Icon Dark",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ozone": {
+      "name": "Ozone",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "packer": {
+      "name": "Packer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pagerduty": {
+      "name": "Pagerduty",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pandora": {
+      "name": "Pandora",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "papers-with-code": {
+      "name": "Papers With Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "parcel": {
+      "name": "Parcel",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "percy": {
+      "name": "Percy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "perf-rocks": {
+      "name": "Perf Rocks",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "perses": {
+      "name": "Perses",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "phpstorm": {
+      "name": "Phpstorm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pingdom": {
+      "name": "Pingdom",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pingy": {
+      "name": "Pingy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pinpoint": {
+      "name": "Pinpoint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pipecd": {
+      "name": "Pipecd",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pipedream": {
+      "name": "Pipedream",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pixie": {
+      "name": "Pixie",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pkg": {
+      "name": "Pkg",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "plastic-scm": {
+      "name": "Plastic Scm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "platformio": {
+      "name": "Platformio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "playwright": {
+      "name": "Playwright",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pm2": {
+      "name": "Pm2",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pnpm": {
+      "name": "Pnpm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "podman-desktop": {
+      "name": "Podman Desktop",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "portainer": {
+      "name": "Portainer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "porter-sh": {
+      "name": "Porter Sh",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "postman": {
+      "name": "Postman",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "powerful-seal": {
+      "name": "Powerful Seal",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "prerender": {
+      "name": "Prerender",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "prettier": {
+      "name": "Prettier",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "projectsyn": {
+      "name": "Projectsyn",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "prometheus": {
+      "name": "Prometheus",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "protractor": {
+      "name": "Protractor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pulumi": {
+      "name": "Pulumi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "puppet": {
+      "name": "Puppet",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "puppeteer": {
+      "name": "Puppeteer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pvy-code": {
+      "name": "Pvy Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pycharm": {
+      "name": "Pycharm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pypi": {
+      "name": "Pypi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "pyup": {
+      "name": "Pyup",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "quay": {
+      "name": "Quay",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "radar": {
+      "name": "Radar",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "radius": {
+      "name": "Radius",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "raftt": {
+      "name": "Raftt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "raml": {
+      "name": "Raml",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rancher": {
+      "name": "Rancher",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "razee": {
+      "name": "Razee",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rclone": {
+      "name": "Rclone",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "refactor": {
+      "name": "Refactor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "release": {
+      "name": "Release",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "renovatebot": {
+      "name": "Renovatebot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "replay": {
+      "name": "Replay",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "replex": {
+      "name": "Replex",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "replit": {
+      "name": "Replit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rider": {
+      "name": "Rider",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rizhiyi": {
+      "name": "Rizhiyi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rollbar": {
+      "name": "Rollbar",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rolldown": {
+      "name": "Rolldown",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rolldown-dark": {
+      "name": "Rolldown Dark",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rolldown-icon-dark": {
+      "name": "Rolldown Icon Dark",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rollupjs": {
+      "name": "Rollupjs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rome": {
+      "name": "Rome",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "ros": {
+      "name": "Ros",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rsbuild": {
+      "name": "Rsbuild",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rspack": {
+      "name": "Rspack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rstudio": {
+      "name": "Rstudio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rubocop": {
+      "name": "Rubocop",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rubygems": {
+      "name": "Rubygems",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rubymine": {
+      "name": "Rubymine",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "run-above": {
+      "name": "Run Above",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "runme-notebooks": {
+      "name": "Runme Notebooks",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "runnable": {
+      "name": "Runnable",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "runscope": {
+      "name": "Runscope",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "rush": {
+      "name": "Rush",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "saltstack": {
+      "name": "Saltstack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "saucelabs": {
+      "name": "Saucelabs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "score": {
+      "name": "Score",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "screwdriver": {
+      "name": "Screwdriver",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sdc": {
+      "name": "Sdc",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sealer": {
+      "name": "Sealer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "selenium": {
+      "name": "Selenium",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "semantic-release": {
+      "name": "Semantic Release",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "semaphore": {
+      "name": "Semaphore",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "semaphoreci": {
+      "name": "Semaphoreci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sensu": {
+      "name": "Sensu",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sentry": {
+      "name": "Sentry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "servicecomb": {
+      "name": "Servicecomb",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "serviceradar": {
+      "name": "Serviceradar",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "shields": {
+      "name": "Shields",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "shifu": {
+      "name": "Shifu",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "shipit": {
+      "name": "Shipit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "shippable": {
+      "name": "Shippable",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "shipwright": {
+      "name": "Shipwright",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sidekick": {
+      "name": "Sidekick",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sidekiq": {
+      "name": "Sidekiq",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "siphon": {
+      "name": "Siphon",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "skaffold": {
+      "name": "Skaffold",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "skaffolder": {
+      "name": "Skaffolder",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "skooner": {
+      "name": "Skooner",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sky-walking": {
+      "name": "Sky Walking",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "skylight": {
+      "name": "Skylight",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "slidev": {
+      "name": "Slidev",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "snowpack": {
+      "name": "Snowpack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sofastack-sofa-tracer": {
+      "name": "Sofastack Sofa Tracer",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "solarwinds": {
+      "name": "Solarwinds",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sonarcloud": {
+      "name": "Sonarcloud",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sonarlint": {
+      "name": "Sonarlint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sonarqube": {
+      "name": "Sonarqube",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sosivio": {
+      "name": "Sosivio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sourcegraph": {
+      "name": "Sourcegraph",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sourcetrail": {
+      "name": "Sourcetrail",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sourcetree": {
+      "name": "Sourcetree",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "speedcurve": {
+      "name": "Speedcurve",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "spinnaker": {
+      "name": "Spinnaker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "splitio": {
+      "name": "Splitio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "splunk": {
+      "name": "Splunk",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "spot": {
+      "name": "Spot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "spring-cloud-sleuth": {
+      "name": "Spring Cloud Sleuth",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "squash": {
+      "name": "Squash",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stackblitz": {
+      "name": "Stackblitz",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stacker": {
+      "name": "Stacker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stackstate": {
+      "name": "Stackstate",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stash": {
+      "name": "Stash",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "statuspage": {
+      "name": "Statuspage",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stdlib": {
+      "name": "Stdlib",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "steadybit": {
+      "name": "Steadybit",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stepsize": {
+      "name": "Stepsize",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stetho": {
+      "name": "Stetho",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stigg": {
+      "name": "Stigg",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stoplight": {
+      "name": "Stoplight",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "storybook": {
+      "name": "Storybook",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "strider": {
+      "name": "Strider",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "styleci": {
+      "name": "Styleci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stylefmt": {
+      "name": "Stylefmt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "stylelint": {
+      "name": "Stylelint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sublimemerge": {
+      "name": "Sublimemerge",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sublimetext": {
+      "name": "Sublimetext",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "subversion": {
+      "name": "Subversion",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "svgomg": {
+      "name": "Svgomg",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "swagger": {
+      "name": "Swagger",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "swc": {
+      "name": "Swc",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "swiftype": {
+      "name": "Swiftype",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "swimm": {
+      "name": "Swimm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sws": {
+      "name": "Sws",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "sysdig": {
+      "name": "Sysdig",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tabby": {
+      "name": "Tabby",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tanka": {
+      "name": "Tanka",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tastejs": {
+      "name": "Tastejs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "teamcity": {
+      "name": "Teamcity",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tekton": {
+      "name": "Tekton",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "telemetryhub-scoutapm": {
+      "name": "Telemetryhub Scoutapm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "telepresence": {
+      "name": "Telepresence",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tencent-cloud-log-service": {
+      "name": "Tencent Cloud Log Service",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "terminal": {
+      "name": "Terminal",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "terraform": {
+      "name": "Terraform",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "terranetes": {
+      "name": "Terranetes",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "terser": {
+      "name": "Terser",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "testcafe": {
+      "name": "Testcafe",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "testing-library": {
+      "name": "Testing Library",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "testkube": {
+      "name": "Testkube",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "testlodge": {
+      "name": "Testlodge",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "testmunk": {
+      "name": "Testmunk",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "thimble": {
+      "name": "Thimble",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tilt": {
+      "name": "Tilt",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tingyun": {
+      "name": "Tingyun",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tinkerbell": {
+      "name": "Tinkerbell",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "todomvc": {
+      "name": "Todomvc",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tomcat": {
+      "name": "Tomcat",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "traas-bos": {
+      "name": "Traas Bos",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "traas-has": {
+      "name": "Traas Has",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "trac": {
+      "name": "Trac",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "trace": {
+      "name": "Trace",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "tracetest": {
+      "name": "Tracetest",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "traefik": {
+      "name": "Traefik",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "travis-ci": {
+      "name": "Travis Ci",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "travis-ci-monochrome": {
+      "name": "Travis Ci Monochrome",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "trickster": {
+      "name": "Trickster",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "trink": {
+      "name": "Trink",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "turbonomic": {
+      "name": "Turbonomic",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "turbopack": {
+      "name": "Turbopack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "turborepo": {
+      "name": "Turborepo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "undertow": {
+      "name": "Undertow",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "unitjs": {
+      "name": "Unitjs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "unleash": {
+      "name": "Unleash",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "unryo": {
+      "name": "Unryo",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "updatecli": {
+      "name": "Updatecli",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "uptime-monitor": {
+      "name": "Uptime Monitor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "uv": {
+      "name": "Uv",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "uwsgi": {
+      "name": "Uwsgi",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vagrant": {
+      "name": "Vagrant",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vamp": {
+      "name": "Vamp",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vector": {
+      "name": "Vector",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vector-timber": {
+      "name": "Vector Timber",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "verdaccio": {
+      "name": "Verdaccio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "victorops": {
+      "name": "Victorops",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vim": {
+      "name": "Vim",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "virtasant": {
+      "name": "Virtasant",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "visual-studio": {
+      "name": "Visual Studio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "visual-studio-code": {
+      "name": "Visual Studio Code",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vite": {
+      "name": "Vite",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vite-dark": {
+      "name": "Vite Dark",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vite-icon-dark": {
+      "name": "Vite Icon Dark",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vitejs": {
+      "name": "Vitejs",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vitest": {
+      "name": "Vitest",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vito-deploy": {
+      "name": "Vito Deploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vmware-application-catalog": {
+      "name": "Vmware Application Catalog",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vmware-aria-operations-for-applications": {
+      "name": "Vmware Aria Operations For Applications",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vmware-vsphere": {
+      "name": "Vmware Vsphere",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "volar": {
+      "name": "Volar",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "volcano-engine-apmplus": {
+      "name": "Volcano Engine Apmplus",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "volcano-engine-vmp": {
+      "name": "Volcano Engine Vmp",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "volta": {
+      "name": "Volta",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "vscodek8stools": {
+      "name": "Vscodek8stools",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "wakatime": {
+      "name": "Wakatime",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "warp": {
+      "name": "Warp",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "watchman": {
+      "name": "Watchman",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "waypoint": {
+      "name": "Waypoint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "wayscript": {
+      "name": "Wayscript",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "webdriverio": {
+      "name": "Webdriverio",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "webhint": {
+      "name": "Webhint",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "webpack": {
+      "name": "Webpack",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "webstorm": {
+      "name": "Webstorm",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "wercker": {
+      "name": "Wercker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "werf": {
+      "name": "Werf",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "whats-up-docker": {
+      "name": "Whats Up Docker",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "wildfly": {
+      "name": "Wildfly",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "windsurf": {
+      "name": "Windsurf",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "wmr": {
+      "name": "Wmr",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "world-monitor": {
+      "name": "World Monitor",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "x-ray-goggles": {
+      "name": "X Ray Goggles",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "xampp": {
+      "name": "Xampp",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "xcode": {
+      "name": "Xcode",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "xl-deploy": {
+      "name": "Xl Deploy",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "xoap-plain": {
+      "name": "Xoap Plain",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "xray-for-jira": {
+      "name": "Xray For Jira",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "xregistry": {
+      "name": "Xregistry",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "yarn": {
+      "name": "Yarn",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "yeoman": {
+      "name": "Yeoman",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "yoke": {
+      "name": "Yoke",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "zabbix": {
+      "name": "Zabbix",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "zed": {
+      "name": "Zed",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "zipkin": {
+      "name": "Zipkin",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "zot": {
+      "name": "Zot",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "zsh": {
+      "name": "Zsh",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    },
+    "zuul": {
+      "name": "Zuul",
+      "keywords": [
+        "dev",
+        "dev",
+        "tools",
+        "ci"
+      ]
+    }
+  }
+}

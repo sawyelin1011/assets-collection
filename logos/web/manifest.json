@@ -1,0 +1,501 @@
+{
+  "name": "Web Standards & Protocols",
+  "description": "55 brand icons — Web Standards & Protocols",
+  "icons": {
+    "amp": {
+      "name": "Amp",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "copyleft": {
+      "name": "Copyleft",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "copyleft-pirate": {
+      "name": "Copyleft Pirate",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "css": {
+      "name": "Css",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "css-3": {
+      "name": "Css 3",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "css-3-official": {
+      "name": "Css 3 Official",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "epub": {
+      "name": "Epub",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "fetch": {
+      "name": "Fetch",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "freedomdefined": {
+      "name": "Freedomdefined",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "gravatar": {
+      "name": "Gravatar",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "home-assistant": {
+      "name": "Home Assistant",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "html-5": {
+      "name": "Html 5",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "html5-boilerplate": {
+      "name": "Html5 Boilerplate",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "ieee": {
+      "name": "Ieee",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "ietf": {
+      "name": "Ietf",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "internet-archive": {
+      "name": "Internet Archive",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "jamstack": {
+      "name": "Jamstack",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "json": {
+      "name": "Json",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "json-ld": {
+      "name": "Json Ld",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "json-schema": {
+      "name": "Json Schema",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "jsonfeed": {
+      "name": "Jsonfeed",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "markdown": {
+      "name": "Markdown",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "mdn": {
+      "name": "Mdn",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "mdx": {
+      "name": "Mdx",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "microformats": {
+      "name": "Microformats",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "open-graph": {
+      "name": "Open Graph",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "openjs-foundation": {
+      "name": "Openjs Foundation",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "opensource": {
+      "name": "Opensource",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "oshw": {
+      "name": "Oshw",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "promises": {
+      "name": "Promises",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "pwa": {
+      "name": "Pwa",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "rest": {
+      "name": "Rest",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "rss": {
+      "name": "Rss",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "semantic-web": {
+      "name": "Semantic Web",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "solid": {
+      "name": "Solid",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "svg": {
+      "name": "Svg",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "toml": {
+      "name": "Toml",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "unicode": {
+      "name": "Unicode",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "w3c": {
+      "name": "W3c",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "web-dev": {
+      "name": "Web Dev",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "web-fundamentals": {
+      "name": "Web Fundamentals",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "webcomponents": {
+      "name": "Webcomponents",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "webgpu": {
+      "name": "Webgpu",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "webhooks": {
+      "name": "Webhooks",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "webmention": {
+      "name": "Webmention",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "webplatform": {
+      "name": "Webplatform",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "webrtc": {
+      "name": "Webrtc",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "websocket": {
+      "name": "Websocket",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "whatwg": {
+      "name": "Whatwg",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "wifi": {
+      "name": "Wifi",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "xmpp": {
+      "name": "Xmpp",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "yaml": {
+      "name": "Yaml",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "zigbee": {
+      "name": "Zigbee",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    },
+    "zwave": {
+      "name": "Zwave",
+      "keywords": [
+        "web",
+        "web",
+        "standards",
+        "protocols"
+      ]
+    }
+  }
+}

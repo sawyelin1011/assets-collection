@@ -1,0 +1,14 @@
+{
+  "name": "AI & Machine Learning",
+  "description": "110 brand icons — AI & Machine Learning",
+  "icons": {
+    "openai": {
+      "name": "OpenAI",
+      "keywords": ["ai", "AI & Machine Learning", "opensource", "gpt"]
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "keywords": ["ai", "AI & Machine Learning", "claude"]
+    }
+  }
+}

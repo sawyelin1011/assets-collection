@@ -1,0 +1,1710 @@
+{
+  "name": "Databases & Data",
+  "description": "213 brand icons — Databases & Data",
+  "icons": {
+    "aerospike": {
+      "name": "Aerospike",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "airbyte": {
+      "name": "Airbyte",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "airflow": {
+      "name": "Airflow",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "algolia": {
+      "name": "Algolia",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "altair": {
+      "name": "Altair",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "amazon-kinesis": {
+      "name": "Amazon Kinesis",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apache-age": {
+      "name": "Apache Age",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apache-flink": {
+      "name": "Apache Flink",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apache-ignite": {
+      "name": "Apache Ignite",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apache-spark": {
+      "name": "Apache Spark",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apache-streampipes": {
+      "name": "Apache Streampipes",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apache-superset": {
+      "name": "Apache Superset",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "apicurio-registry": {
+      "name": "Apicurio Registry",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "appbase": {
+      "name": "Appbase",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "appbaseio": {
+      "name": "Appbaseio",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "arangodb": {
+      "name": "Arangodb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "arkflow": {
+      "name": "Arkflow",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "astronomer": {
+      "name": "Astronomer",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "aurora": {
+      "name": "Aurora",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "automq": {
+      "name": "Automq",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "azure-cosmos-db": {
+      "name": "Azure Cosmos Db",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "azure-event-hubs": {
+      "name": "Azure Event Hubs",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "azure-sql-db": {
+      "name": "Azure Sql Db",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "azure-sql-server": {
+      "name": "Azure Sql Server",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "beam": {
+      "name": "Beam",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "bklit": {
+      "name": "Bklit",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "carbondata": {
+      "name": "Carbondata",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cassandra": {
+      "name": "Cassandra",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cdevents": {
+      "name": "Cdevents",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "chroma": {
+      "name": "Chroma",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "clickhouse": {
+      "name": "Clickhouse",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cloud-events": {
+      "name": "Cloud Events",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cloudant": {
+      "name": "Cloudant",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cloudera": {
+      "name": "Cloudera",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cloudnative-pg": {
+      "name": "Cloudnative Pg",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cockroachdb": {
+      "name": "Cockroachdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "convex": {
+      "name": "Convex",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "couchbase": {
+      "name": "Couchbase",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "couchdb": {
+      "name": "Couchdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "crateio": {
+      "name": "Crateio",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "crunchy-data": {
+      "name": "Crunchy Data",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "cube": {
+      "name": "Cube",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "data-station": {
+      "name": "Data Station",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "database-labs": {
+      "name": "Database Labs",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "databasement": {
+      "name": "Databasement",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "databend": {
+      "name": "Databend",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "databricks": {
+      "name": "Databricks",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "datasette": {
+      "name": "Datasette",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "db-ui": {
+      "name": "Db Ui",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "dbt": {
+      "name": "Dbt",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "deepstream": {
+      "name": "Deepstream",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "dgraph": {
+      "name": "Dgraph",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "doctrine": {
+      "name": "Doctrine",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "dolt": {
+      "name": "Dolt",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "doris": {
+      "name": "Doris",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "drasi": {
+      "name": "Drasi",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "drizzle": {
+      "name": "Drizzle",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "druid": {
+      "name": "Druid",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "duckdb": {
+      "name": "Duckdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "edgedb": {
+      "name": "Edgedb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "eduplace": {
+      "name": "Eduplace",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "elastic": {
+      "name": "Elastic",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "elasticsearch": {
+      "name": "Elasticsearch",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "endee": {
+      "name": "Endee",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "fauna": {
+      "name": "Fauna",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "flink": {
+      "name": "Flink",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "foundationdb": {
+      "name": "Foundationdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "glassflow": {
+      "name": "Glassflow",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "google-cloud-dataflow": {
+      "name": "Google Cloud Dataflow",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "google-data-studio": {
+      "name": "Google Data Studio",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "graphscope": {
+      "name": "Graphscope",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "greptimedb": {
+      "name": "Greptimedb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "gunjs": {
+      "name": "Gunjs",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "h2-database": {
+      "name": "H2 Database",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "hadoop": {
+      "name": "Hadoop",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "hazelcast": {
+      "name": "Hazelcast",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "hbase": {
+      "name": "Hbase",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "heron": {
+      "name": "Heron",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "hibernate": {
+      "name": "Hibernate",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "humongous": {
+      "name": "Humongous",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "ibmdb2": {
+      "name": "Ibmdb2",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "iguazio": {
+      "name": "Iguazio",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "impala": {
+      "name": "Impala",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "importio": {
+      "name": "Importio",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "infinispan": {
+      "name": "Infinispan",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "influxdb": {
+      "name": "Influxdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "intersystemsiris": {
+      "name": "Intersystemsiris",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "kafka": {
+      "name": "Kafka",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "keydb": {
+      "name": "Keydb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "kinto": {
+      "name": "Kinto",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "knex": {
+      "name": "Knex",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "kube-db-by-apps-code": {
+      "name": "Kube Db By Apps Code",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "kubeblocks": {
+      "name": "Kubeblocks",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "kubemq": {
+      "name": "Kubemq",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "leveldb": {
+      "name": "Leveldb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "libreoffice-colibre-database": {
+      "name": "Libreoffice Colibre Database",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "looker": {
+      "name": "Looker",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "lucene": {
+      "name": "Lucene",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "lucene-net": {
+      "name": "Lucene Net",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "mariadb": {
+      "name": "Mariadb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "meilisearch": {
+      "name": "Meilisearch",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "memcached": {
+      "name": "Memcached",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "memgraph": {
+      "name": "Memgraph",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "memphis": {
+      "name": "Memphis",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "memsql": {
+      "name": "Memsql",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "metabase": {
+      "name": "Metabase",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "microsoft-access": {
+      "name": "Microsoft Access",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "microsoft-power-bi": {
+      "name": "Microsoft Power Bi",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "microsoft-sql-server": {
+      "name": "Microsoft Sql Server",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "milvus": {
+      "name": "Milvus",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "mlab": {
+      "name": "Mlab",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "mongodb": {
+      "name": "Mongodb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "mongolab": {
+      "name": "Mongolab",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "mysql": {
+      "name": "Mysql",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "nats": {
+      "name": "Nats",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "nebulagraph": {
+      "name": "Nebulagraph",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "neo4j": {
+      "name": "Neo4j",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "neon": {
+      "name": "Neon",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "nocodb": {
+      "name": "Nocodb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "numaproj": {
+      "name": "Numaproj",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "nuodb": {
+      "name": "Nuodb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "observablehq": {
+      "name": "Observablehq",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "oceanbase": {
+      "name": "Oceanbase",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "openeverest": {
+      "name": "Openeverest",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "opengemini": {
+      "name": "Opengemini",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "openmessaging": {
+      "name": "Openmessaging",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "opensearch": {
+      "name": "Opensearch",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "orient-db": {
+      "name": "Orient Db",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "pachyderm": {
+      "name": "Pachyderm",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "panweidb": {
+      "name": "Panweidb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "parsehub": {
+      "name": "Parsehub",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "part-db": {
+      "name": "Part Db",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "percona": {
+      "name": "Percona",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "pinecone": {
+      "name": "Pinecone",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "plainsignal": {
+      "name": "Plainsignal",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "planetscale": {
+      "name": "Planetscale",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "polardb": {
+      "name": "Polardb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "postgraphile": {
+      "name": "Postgraphile",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "postgresql": {
+      "name": "Postgresql",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "pouchdb": {
+      "name": "Pouchdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "powersync": {
+      "name": "Powersync",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "pravega": {
+      "name": "Pravega",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "prefect": {
+      "name": "Prefect",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "presto": {
+      "name": "Presto",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "prisma": {
+      "name": "Prisma",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "pulsar": {
+      "name": "Pulsar",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "pumpkindb": {
+      "name": "Pumpkindb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "qdrant": {
+      "name": "Qdrant",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "qlik": {
+      "name": "Qlik",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "qubole": {
+      "name": "Qubole",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "quobyte": {
+      "name": "Quobyte",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "rabbitmq": {
+      "name": "Rabbitmq",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "realm": {
+      "name": "Realm",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "redis": {
+      "name": "Redis",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "redsmin": {
+      "name": "Redsmin",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "rethinkdb": {
+      "name": "Rethinkdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "riak": {
+      "name": "Riak",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "risingwave": {
+      "name": "Risingwave",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "rocksdb": {
+      "name": "Rocksdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "rsmq": {
+      "name": "Rsmq",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "rxdb": {
+      "name": "Rxdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "scalardb": {
+      "name": "Scalardb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "schemahero": {
+      "name": "Schemahero",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "scylladb": {
+      "name": "Scylladb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "seata": {
+      "name": "Seata",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "sequelize": {
+      "name": "Sequelize",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "shardingsphere": {
+      "name": "Shardingsphere",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "siddhi": {
+      "name": "Siddhi",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "singlestore": {
+      "name": "Singlestore",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "snaplet": {
+      "name": "Snaplet",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "snowflake": {
+      "name": "Snowflake",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "software": {
+      "name": "Software",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "solr": {
+      "name": "Solr",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "spark": {
+      "name": "Spark",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "sparql": {
+      "name": "Sparql",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "spicedb": {
+      "name": "Spicedb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "sqldep": {
+      "name": "Sqldep",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "sqlite": {
+      "name": "Sqlite",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "starrocks": {
+      "name": "Starrocks",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "stitch": {
+      "name": "Stitch",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "stolon": {
+      "name": "Stolon",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "strimzi": {
+      "name": "Strimzi",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "surrealdb": {
+      "name": "Surrealdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "tableau": {
+      "name": "Tableau",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "talend": {
+      "name": "Talend",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "talend-data-streams": {
+      "name": "Talend Data Streams",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "tarantool": {
+      "name": "Tarantool",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "tdengine": {
+      "name": "Tdengine",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "the-movie-database": {
+      "name": "The Movie Database",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "tidb": {
+      "name": "Tidb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "timescale": {
+      "name": "Timescale",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "treasuredata": {
+      "name": "Treasuredata",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "tremor": {
+      "name": "Tremor",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "turso": {
+      "name": "Turso",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "typeorm": {
+      "name": "Typeorm",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "typesense": {
+      "name": "Typesense",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "upstash": {
+      "name": "Upstash",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "uqbar": {
+      "name": "Uqbar",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "userver": {
+      "name": "Userver",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "vald": {
+      "name": "Vald",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "vernemq": {
+      "name": "Vernemq",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "vertica-ot": {
+      "name": "Vertica Ot",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "victoriametrics": {
+      "name": "Victoriametrics",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "visual-db": {
+      "name": "Visual Db",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "vitess": {
+      "name": "Vitess",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "voltdb": {
+      "name": "Voltdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "weaviate": {
+      "name": "Weaviate",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "xata": {
+      "name": "Xata",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "xplenty": {
+      "name": "Xplenty",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "xtdb": {
+      "name": "Xtdb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "ydb": {
+      "name": "Ydb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "yugabyte": {
+      "name": "Yugabyte",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    },
+    "yugabytedb": {
+      "name": "Yugabytedb",
+      "keywords": [
+        "db",
+        "databases",
+        "data"
+      ]
+    }
+  }
+}

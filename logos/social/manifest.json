@@ -1,0 +1,854 @@
+{
+  "name": "Social & Communication",
+  "description": "106 brand icons — Social & Communication",
+  "icons": {
+    "activitypub": {
+      "name": "Activitypub",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "amazon-chime": {
+      "name": "Amazon Chime",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "badoo": {
+      "name": "Badoo",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "bluesky": {
+      "name": "Bluesky",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "briar": {
+      "name": "Briar",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "bskysocial": {
+      "name": "Bskysocial",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "campfire": {
+      "name": "Campfire",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "carrd": {
+      "name": "Carrd",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "dailydev": {
+      "name": "Dailydev",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "delicious": {
+      "name": "Delicious",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "delicious-burger": {
+      "name": "Delicious Burger",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "delta-chat": {
+      "name": "Delta Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "dev": {
+      "name": "Dev",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "discord": {
+      "name": "Discord",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "discourse": {
+      "name": "Discourse",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "disqus": {
+      "name": "Disqus",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "ello": {
+      "name": "Ello",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "facebook": {
+      "name": "Facebook",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "fediverse": {
+      "name": "Fediverse",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "fleep": {
+      "name": "Fleep",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "friendica": {
+      "name": "Friendica",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "gitter": {
+      "name": "Gitter",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "gnu-social": {
+      "name": "Gnu Social",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "goodreads": {
+      "name": "Goodreads",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "google-chat": {
+      "name": "Google Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "google-chat-2026": {
+      "name": "Google Chat 2026",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "google-meet": {
+      "name": "Google Meet",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "google-plus": {
+      "name": "Google Plus",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "gotosocial": {
+      "name": "Gotosocial",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "guilded": {
+      "name": "Guilded",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "habitat-social": {
+      "name": "Habitat Social",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "hackernews": {
+      "name": "Hackernews",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "hashnode": {
+      "name": "Hashnode",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "hipchat": {
+      "name": "Hipchat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "imgur": {
+      "name": "Imgur",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "infojobs": {
+      "name": "Infojobs",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "instagram": {
+      "name": "Instagram",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "libera-chat": {
+      "name": "Libera Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "line": {
+      "name": "Line",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "linkedin": {
+      "name": "Linkedin",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "little-chat": {
+      "name": "Little Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "lobe-chat": {
+      "name": "Lobe Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "lobsters": {
+      "name": "Lobsters",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "manzdev": {
+      "name": "Manzdev",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "mastodon": {
+      "name": "Mastodon",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "matrix": {
+      "name": "Matrix",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "mattermost": {
+      "name": "Mattermost",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "medium": {
+      "name": "Medium",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "meetup": {
+      "name": "Meetup",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "messenger": {
+      "name": "Messenger",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "microsoft-teams": {
+      "name": "Microsoft Teams",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "midudev": {
+      "name": "Midudev",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "nextcloud-social": {
+      "name": "Nextcloud Social",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "noysi": {
+      "name": "Noysi",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "ok-ru": {
+      "name": "Ok Ru",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "openhunts": {
+      "name": "Openhunts",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "peerlist": {
+      "name": "Peerlist",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "periscope": {
+      "name": "Periscope",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "pixelfed": {
+      "name": "Pixelfed",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "producthunt": {
+      "name": "Producthunt",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "qq": {
+      "name": "Qq",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "quiet-chat": {
+      "name": "Quiet Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "quora": {
+      "name": "Quora",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "reddit": {
+      "name": "Reddit",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "rocket-chat": {
+      "name": "Rocket Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "sameroom": {
+      "name": "Sameroom",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "signal": {
+      "name": "Signal",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "simplex-chat": {
+      "name": "Simplex Chat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "skype": {
+      "name": "Skype",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "slack": {
+      "name": "Slack",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "snapchat": {
+      "name": "Snapchat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "social-blade": {
+      "name": "Social Blade",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "socialhome": {
+      "name": "Socialhome",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "socialtables": {
+      "name": "Socialtables",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "stackexchange": {
+      "name": "Stackexchange",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "stackoverflow": {
+      "name": "Stackoverflow",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "stackshare": {
+      "name": "Stackshare",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "steemit": {
+      "name": "Steemit",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "strava": {
+      "name": "Strava",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "stumbleupon": {
+      "name": "Stumbleupon",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "substack": {
+      "name": "Substack",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "teamspeak": {
+      "name": "Teamspeak",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "telegram": {
+      "name": "Telegram",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "threads": {
+      "name": "Threads",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "threema": {
+      "name": "Threema",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "tiktok": {
+      "name": "Tiktok",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "tox": {
+      "name": "Tox",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "tumblr": {
+      "name": "Tumblr",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "twitter": {
+      "name": "Twitter",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "uxanarangel": {
+      "name": "Uxanarangel",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "uxcorprangel": {
+      "name": "Uxcorprangel",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "viber": {
+      "name": "Viber",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "vine": {
+      "name": "Vine",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "vk": {
+      "name": "Vk",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "webex": {
+      "name": "Webex",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "wechat": {
+      "name": "Wechat",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "whatsapp": {
+      "name": "Whatsapp",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "whatsapp-monochrome": {
+      "name": "Whatsapp Monochrome",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "wire": {
+      "name": "Wire",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "workplace": {
+      "name": "Workplace",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "x": {
+      "name": "X",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "xing": {
+      "name": "Xing",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "yammer": {
+      "name": "Yammer",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "zoom": {
+      "name": "Zoom",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    },
+    "zulip": {
+      "name": "Zulip",
+      "keywords": [
+        "social",
+        "social",
+        "communication"
+      ]
+    }
+  }
+}

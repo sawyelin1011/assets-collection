@@ -1,0 +1,636 @@
+{
+  "name": "E-commerce & CMS",
+  "description": "70 brand icons — E-commerce & CMS",
+  "icons": {
+    "alfresco": {
+      "name": "Alfresco",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "aliexpress": {
+      "name": "Aliexpress",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "apostrophe": {
+      "name": "Apostrophe",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "app-store": {
+      "name": "App Store",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "appaloosa-store": {
+      "name": "Appaloosa Store",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "basekit": {
+      "name": "Basekit",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "bigcommerce": {
+      "name": "Bigcommerce",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "blogger": {
+      "name": "Blogger",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "bubble": {
+      "name": "Bubble",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "chevereto": {
+      "name": "Chevereto",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "cockpit": {
+      "name": "Cockpit",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "concrete5": {
+      "name": "Concrete5",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "concretecms": {
+      "name": "Concretecms",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "contentful": {
+      "name": "Contentful",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "craft": {
+      "name": "Craft",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "craftcms": {
+      "name": "Craftcms",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "curseforge": {
+      "name": "Curseforge",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "datocms": {
+      "name": "Datocms",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "directus": {
+      "name": "Directus",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "drupal": {
+      "name": "Drupal",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "druplicon": {
+      "name": "Druplicon",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "ebay": {
+      "name": "Ebay",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "elasticpath": {
+      "name": "Elasticpath",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "elementor": {
+      "name": "Elementor",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "etsy": {
+      "name": "Etsy",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "event-store": {
+      "name": "Event Store",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "expressionengine": {
+      "name": "Expressionengine",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "flarum": {
+      "name": "Flarum",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "ghost": {
+      "name": "Ghost",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "grav": {
+      "name": "Grav",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "home-assistant-community-store": {
+      "name": "Home Assistant Community Store",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "hotmart": {
+      "name": "Hotmart",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "joomla": {
+      "name": "Joomla",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "keystonejs": {
+      "name": "Keystonejs",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "kirby": {
+      "name": "Kirby",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "magento": {
+      "name": "Magento",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "medusa": {
+      "name": "Medusa",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "mercado-libre": {
+      "name": "Mercado Libre",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "microsoft-store": {
+      "name": "Microsoft Store",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "modx": {
+      "name": "Modx",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "moltin": {
+      "name": "Moltin",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "opencart": {
+      "name": "Opencart",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "pagekit": {
+      "name": "Pagekit",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "payload": {
+      "name": "Payload",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "prestashop": {
+      "name": "Prestashop",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "prismic": {
+      "name": "Prismic",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "processwire": {
+      "name": "Processwire",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "procure": {
+      "name": "Procure",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "rowy": {
+      "name": "Rowy",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "sanity": {
+      "name": "Sanity",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "shogun": {
+      "name": "Shogun",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "shopify": {
+      "name": "Shopify",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "spree": {
+      "name": "Spree",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "squarespace": {
+      "name": "Squarespace",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "stackbit": {
+      "name": "Stackbit",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "storyblok": {
+      "name": "Storyblok",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "strapi": {
+      "name": "Strapi",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "sub-store": {
+      "name": "Sub Store",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "takealot": {
+      "name": "Takealot",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "tapcart": {
+      "name": "Tapcart",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "tina": {
+      "name": "Tina",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "typo3": {
+      "name": "Typo3",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "wagtail": {
+      "name": "Wagtail",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "weebly": {
+      "name": "Weebly",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "whop": {
+      "name": "Whop",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "wix": {
+      "name": "Wix",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "woocommerce": {
+      "name": "Woocommerce",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "wordpress": {
+      "name": "Wordpress",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "wordpress-icon-alt": {
+      "name": "Wordpress Icon Alt",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    },
+    "xcart": {
+      "name": "Xcart",
+      "keywords": [
+        "shop",
+        "e",
+        "commerce",
+        "cms"
+      ]
+    }
+  }
+}

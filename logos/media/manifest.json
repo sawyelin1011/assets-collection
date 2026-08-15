@@ -1,0 +1,870 @@
+{
+  "name": "Media & Entertainment",
+  "description": "108 brand icons — Media & Entertainment",
+  "icons": {
+    "500px": {
+      "name": "500px",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "acast": {
+      "name": "Acast",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "ace-stream": {
+      "name": "Ace Stream",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "airplay-video": {
+      "name": "Airplay Video",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "amazon-music": {
+      "name": "Amazon Music",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "amazon-prime-video": {
+      "name": "Amazon Prime Video",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "apple-music": {
+      "name": "Apple Music",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "apple-tv": {
+      "name": "Apple Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "apple-tv-plus": {
+      "name": "Apple Tv Plus",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "applepodcasts": {
+      "name": "Applepodcasts",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "bandcamp": {
+      "name": "Bandcamp",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "cardinal-music": {
+      "name": "Cardinal Music",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "dailymotion": {
+      "name": "Dailymotion",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "deezer": {
+      "name": "Deezer",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "descript": {
+      "name": "Descript",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "disney-plus": {
+      "name": "Disney Plus",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "downpour": {
+      "name": "Downpour",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "ea": {
+      "name": "Ea",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "envato": {
+      "name": "Envato",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "epic-games": {
+      "name": "Epic Games",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "eslgaming": {
+      "name": "Eslgaming",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "facebook-gaming": {
+      "name": "Facebook Gaming",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "ffmpeg": {
+      "name": "Ffmpeg",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "flickr": {
+      "name": "Flickr",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "floatplane": {
+      "name": "Floatplane",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "foobar2000": {
+      "name": "Foobar2000",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "game-developer": {
+      "name": "Game Developer",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "game-jolt": {
+      "name": "Game Jolt",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "game-science": {
+      "name": "Game Science",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "gogcom": {
+      "name": "Gogcom",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "google-display-and-video-360": {
+      "name": "Google Display And Video 360",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "google-photos": {
+      "name": "Google Photos",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "google-podcasts": {
+      "name": "Google Podcasts",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "hulu": {
+      "name": "Hulu",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "humblebundle": {
+      "name": "Humblebundle",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "iheartradio": {
+      "name": "Iheartradio",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "imdb": {
+      "name": "Imdb",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "itch-io": {
+      "name": "Itch Io",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "itunes-podcasts": {
+      "name": "Itunes Podcasts",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "jacobin": {
+      "name": "Jacobin",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "jellyfin": {
+      "name": "Jellyfin",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "kick": {
+      "name": "Kick",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "kodi": {
+      "name": "Kodi",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "kwsx-radio": {
+      "name": "Kwsx Radio",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "lastfm": {
+      "name": "Lastfm",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "logitech-gaming": {
+      "name": "Logitech Gaming",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "lollypop-music-player": {
+      "name": "Lollypop Music Player",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "lyrion-music-server": {
+      "name": "Lyrion Music Server",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "minecraft": {
+      "name": "Minecraft",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "mlb-tv": {
+      "name": "Mlb Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "movie-pilot": {
+      "name": "Movie Pilot",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "music-assistant": {
+      "name": "Music Assistant",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "music-player-daemon": {
+      "name": "Music Player Daemon",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "netflix": {
+      "name": "Netflix",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "newpipe": {
+      "name": "Newpipe",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "nodecast-tv": {
+      "name": "Nodecast Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "nrk-tv": {
+      "name": "Nrk Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "obs": {
+      "name": "Obs",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "opencast": {
+      "name": "Opencast",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "overcast": {
+      "name": "Overcast",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "pcgamingwiki": {
+      "name": "Pcgamingwiki",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "peertube": {
+      "name": "Peertube",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "pepperbox-tv": {
+      "name": "Pepperbox Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "picarto-tv": {
+      "name": "Picarto Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "picasa": {
+      "name": "Picasa",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "planning-center-music-stand": {
+      "name": "Planning Center Music Stand",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "playstation": {
+      "name": "Playstation",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "plex": {
+      "name": "Plex",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "pocketcasts": {
+      "name": "Pocketcasts",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "podcast-addict": {
+      "name": "Podcast Addict",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "podcast-index": {
+      "name": "Podcast Index",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "prime-video": {
+      "name": "Prime Video",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "prime-video-alt": {
+      "name": "Prime Video Alt",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "radio-france": {
+      "name": "Radio France",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "roblox": {
+      "name": "Roblox",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "rockstar": {
+      "name": "Rockstar",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "rumble": {
+      "name": "Rumble",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "samsung-tv-plus": {
+      "name": "Samsung Tv Plus",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "scribd": {
+      "name": "Scribd",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "sky": {
+      "name": "Sky",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "slides": {
+      "name": "Slides",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "slideshare": {
+      "name": "Slideshare",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "soundcloud": {
+      "name": "Soundcloud",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "speakerdeck": {
+      "name": "Speakerdeck",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "spotify": {
+      "name": "Spotify",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "steam": {
+      "name": "Steam",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "stitcher": {
+      "name": "Stitcher",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "storyblocks": {
+      "name": "Storyblocks",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "thisamericanlife": {
+      "name": "Thisamericanlife",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "tidal": {
+      "name": "Tidal",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "tunein": {
+      "name": "Tunein",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "tv-time": {
+      "name": "Tv Time",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "twitch": {
+      "name": "Twitch",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "ubisoft": {
+      "name": "Ubisoft",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "uplay": {
+      "name": "Uplay",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "vimeo": {
+      "name": "Vimeo",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "vlc": {
+      "name": "Vlc",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "voicemod": {
+      "name": "Voicemod",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "waipu-tv": {
+      "name": "Waipu Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "webtoons": {
+      "name": "Webtoons",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "webtorrent": {
+      "name": "Webtorrent",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "xbox": {
+      "name": "Xbox",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "xbox-game-pass": {
+      "name": "Xbox Game Pass",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "youtube": {
+      "name": "Youtube",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "youtube-gaming": {
+      "name": "Youtube Gaming",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "youtube-music": {
+      "name": "Youtube Music",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "youtube-tv": {
+      "name": "Youtube Tv",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    },
+    "ytmusic": {
+      "name": "Ytmusic",
+      "keywords": [
+        "media",
+        "media",
+        "entertainment"
+      ]
+    }
+  }
+}

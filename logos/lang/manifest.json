@@ -1,0 +1,1102 @@
+{
+  "name": "Languages & Runtimes",
+  "description": "137 brand icons — Languages & Runtimes",
+  "icons": {
+    "ambient": {
+      "name": "Ambient",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "autoit": {
+      "name": "Autoit",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "azure-kubernetes-service": {
+      "name": "Azure Kubernetes Service",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "bun": {
+      "name": "Bun",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "bytecode-alliance": {
+      "name": "Bytecode Alliance",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "c": {
+      "name": "C",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "c-plusplus": {
+      "name": "C Plusplus",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "c-sharp": {
+      "name": "C Sharp",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "cargo": {
+      "name": "Cargo",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "casper": {
+      "name": "Casper",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "ceylon": {
+      "name": "Ceylon",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "clio-lang": {
+      "name": "Clio Lang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "cljs": {
+      "name": "Cljs",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "clojure": {
+      "name": "Clojure",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "cobol": {
+      "name": "Cobol",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "coffeescript": {
+      "name": "Coffeescript",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "container2wasm": {
+      "name": "Container2wasm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "containerd": {
+      "name": "Containerd",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "cosmonic": {
+      "name": "Cosmonic",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "cosmwasm": {
+      "name": "Cosmwasm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "crates": {
+      "name": "Crates",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "cri-o": {
+      "name": "Cri O",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "crystal": {
+      "name": "Crystal",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "dapr-for-wasmedge": {
+      "name": "Dapr For Wasmedge",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "dart": {
+      "name": "Dart",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "deno": {
+      "name": "Deno",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "dfinity": {
+      "name": "Dfinity",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "docker-member": {
+      "name": "Docker Member",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "dotnet": {
+      "name": "Dotnet",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "ecma": {
+      "name": "Ecma",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "elfconv": {
+      "name": "Elfconv",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "elm": {
+      "name": "Elm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "elm-classic": {
+      "name": "Elm Classic",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "erlang": {
+      "name": "Erlang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "es6": {
+      "name": "Es6",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "eunomia": {
+      "name": "Eunomia",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "fermyon": {
+      "name": "Fermyon",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "filecoin": {
+      "name": "Filecoin",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "flows-network": {
+      "name": "Flows Network",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "fluvio": {
+      "name": "Fluvio",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "fortran": {
+      "name": "Fortran",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "fsharp": {
+      "name": "Fsharp",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "gear": {
+      "name": "Gear",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "gleam": {
+      "name": "Gleam",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "go": {
+      "name": "Go",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "golem": {
+      "name": "Golem",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "gopher": {
+      "name": "Gopher",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "grain": {
+      "name": "Grain",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "hack": {
+      "name": "Hack",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "haskell": {
+      "name": "Haskell",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "haxe": {
+      "name": "Haxe",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "hermes": {
+      "name": "Hermes",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "hhvm": {
+      "name": "Hhvm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "hoa": {
+      "name": "Hoa",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "imba": {
+      "name": "Imba",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "io": {
+      "name": "Io",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "java": {
+      "name": "Java",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "javascript": {
+      "name": "Javascript",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "jruby": {
+      "name": "Jruby",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "julia": {
+      "name": "Julia",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "kotlin": {
+      "name": "Kotlin",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "kuasar": {
+      "name": "Kuasar",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "kube-edge": {
+      "name": "Kube Edge",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "kwasm": {
+      "name": "Kwasm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "libsql": {
+      "name": "Libsql",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "llvm": {
+      "name": "Llvm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "lua": {
+      "name": "Lua",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "lunatic": {
+      "name": "Lunatic",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "matlab": {
+      "name": "Matlab",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "meshery": {
+      "name": "Meshery",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "metatype": {
+      "name": "Metatype",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "micro-python": {
+      "name": "Micro Python",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "mint-lang": {
+      "name": "Mint Lang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "modsurfer": {
+      "name": "Modsurfer",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "mono": {
+      "name": "Mono",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "nasm": {
+      "name": "Nasm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "near": {
+      "name": "Near",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "net": {
+      "name": "Net",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "nim-lang": {
+      "name": "Nim Lang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "nodejs": {
+      "name": "Nodejs",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "nodejs-icon-alt": {
+      "name": "Nodejs Icon Alt",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "observe": {
+      "name": "Observe",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "ocaml": {
+      "name": "Ocaml",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "opengauss": {
+      "name": "Opengauss",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "perl": {
+      "name": "Perl",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "php": {
+      "name": "Php",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "php-alt": {
+      "name": "Php Alt",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "powershell": {
+      "name": "Powershell",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "purescript": {
+      "name": "Purescript",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "pyodide": {
+      "name": "Pyodide",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "pyscript": {
+      "name": "Pyscript",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "python": {
+      "name": "Python",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "quai": {
+      "name": "Quai",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "r-lang": {
+      "name": "R Lang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "reasonml": {
+      "name": "Reasonml",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "redpanda": {
+      "name": "Redpanda",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "rescript": {
+      "name": "Rescript",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "ruby": {
+      "name": "Ruby",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "runwasi": {
+      "name": "Runwasi",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "rust": {
+      "name": "Rust",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "rustwasm": {
+      "name": "Rustwasm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "scala": {
+      "name": "Scala",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "scale": {
+      "name": "Scale",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "sel4": {
+      "name": "Sel4",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "solidity": {
+      "name": "Solidity",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "spiderlightning": {
+      "name": "Spiderlightning",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "spidermonkey": {
+      "name": "Spidermonkey",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "spin": {
+      "name": "Spin",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "spinkube": {
+      "name": "Spinkube",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "superedge": {
+      "name": "Superedge",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "swift": {
+      "name": "Swift",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "taikun": {
+      "name": "Taikun",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "taubyte": {
+      "name": "Taubyte",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "tsnode": {
+      "name": "Tsnode",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "typescript": {
+      "name": "Typescript",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "typescript-icon-round": {
+      "name": "Typescript Icon Round",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "unikraft": {
+      "name": "Unikraft",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "v8": {
+      "name": "V8",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "v8-ignition": {
+      "name": "V8 Ignition",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "v8-turbofan": {
+      "name": "V8 Turbofan",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "vlang": {
+      "name": "Vlang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wa-lang": {
+      "name": "Wa Lang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasix": {
+      "name": "Wasix",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasm": {
+      "name": "Wasm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasm2c": {
+      "name": "Wasm2c",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasm3": {
+      "name": "Wasm3",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasmcloud": {
+      "name": "Wasmcloud",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasmedge-quickjs": {
+      "name": "Wasmedge Quickjs",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wasmer": {
+      "name": "Wasmer",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wavm": {
+      "name": "Wavm",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "wazero": {
+      "name": "Wazero",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "webassembly": {
+      "name": "Webassembly",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "winglang": {
+      "name": "Winglang",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "witc": {
+      "name": "Witc",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "xtend": {
+      "name": "Xtend",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "youki": {
+      "name": "Youki",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    },
+    "zig": {
+      "name": "Zig",
+      "keywords": [
+        "lang",
+        "languages",
+        "runtimes"
+      ]
+    }
+  }
+}

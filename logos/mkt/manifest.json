@@ -1,0 +1,1077 @@
+{
+  "name": "Analytics, Marketing & CRM",
+  "description": "119 brand icons — Analytics, Marketing & CRM",
+  "icons": {
+    "active-campaign": {
+      "name": "Active Campaign",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "admob": {
+      "name": "Admob",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "adroll": {
+      "name": "Adroll",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "amazon-connect": {
+      "name": "Amazon Connect",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "amplitude": {
+      "name": "Amplitude",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "apptentive": {
+      "name": "Apptentive",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "atomic-crm": {
+      "name": "Atomic Crm",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "azure-log-analytics-workspaces": {
+      "name": "Azure Log Analytics Workspaces",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "base": {
+      "name": "Base",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "botanalytics": {
+      "name": "Botanalytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "branch": {
+      "name": "Branch",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "brandfolder": {
+      "name": "Brandfolder",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "braze": {
+      "name": "Braze",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "brevo": {
+      "name": "Brevo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "buffer": {
+      "name": "Buffer",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "campaignmonitor": {
+      "name": "Campaignmonitor",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "close": {
+      "name": "Close",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "counter-analytics": {
+      "name": "Counter Analytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "customerio": {
+      "name": "Customerio",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "delighted": {
+      "name": "Delighted",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "desk": {
+      "name": "Desk",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "doubleclick": {
+      "name": "Doubleclick",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "drift": {
+      "name": "Drift",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "drip": {
+      "name": "Drip",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "ethnio": {
+      "name": "Ethnio",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "eu-mail": {
+      "name": "Eu Mail",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "flowxo": {
+      "name": "Flowxo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "fomo": {
+      "name": "Fomo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "frappe-crm": {
+      "name": "Frappe Crm",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "game-analytics": {
+      "name": "Game Analytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "get-satisfaction": {
+      "name": "Get Satisfaction",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-admob": {
+      "name": "Google Admob",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-ads": {
+      "name": "Google Ads",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-adsense": {
+      "name": "Google Adsense",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-adwords": {
+      "name": "Google Adwords",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-analytics": {
+      "name": "Google Analytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-marketing-platform": {
+      "name": "Google Marketing Platform",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-optimize": {
+      "name": "Google Optimize",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-search-console": {
+      "name": "Google Search Console",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "google-tag-manager": {
+      "name": "Google Tag Manager",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "groovehq": {
+      "name": "Groovehq",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "heap": {
+      "name": "Heap",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "heapanalytics": {
+      "name": "Heapanalytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "helpscout": {
+      "name": "Helpscout",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "hootsuite": {
+      "name": "Hootsuite",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "hotjar": {
+      "name": "Hotjar",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "hubspot": {
+      "name": "Hubspot",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "intercom": {
+      "name": "Intercom",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "itsalive": {
+      "name": "Itsalive",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "keen": {
+      "name": "Keen",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "kissmetrics": {
+      "name": "Kissmetrics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "kissmetrics-monochromatic": {
+      "name": "Kissmetrics Monochromatic",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "kit": {
+      "name": "Kit",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "klaviyo": {
+      "name": "Klaviyo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "ksuite-mail": {
+      "name": "Ksuite Mail",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "launchrock": {
+      "name": "Launchrock",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "litmus": {
+      "name": "Litmus",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "locent": {
+      "name": "Locent",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "lookback": {
+      "name": "Lookback",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mail-archiver": {
+      "name": "Mail Archiver",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mail-com": {
+      "name": "Mail Com",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mail-in-a-box": {
+      "name": "Mail In A Box",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mail-ru": {
+      "name": "Mail Ru",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mailchimp": {
+      "name": "Mailchimp",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mailchimp-freddie": {
+      "name": "Mailchimp Freddie",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mailerlite": {
+      "name": "Mailerlite",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mailgun": {
+      "name": "Mailgun",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mailjet": {
+      "name": "Mailjet",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mandrill": {
+      "name": "Mandrill",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mandrill-shield": {
+      "name": "Mandrill Shield",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "matomo": {
+      "name": "Matomo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mautic": {
+      "name": "Mautic",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mention": {
+      "name": "Mention",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mixmax": {
+      "name": "Mixmax",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mixpanel": {
+      "name": "Mixpanel",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "mparticle": {
+      "name": "Mparticle",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "neonmetrics": {
+      "name": "Neonmetrics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "nextcloud-mail": {
+      "name": "Nextcloud Mail",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "notion-mail": {
+      "name": "Notion Mail",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "olapic": {
+      "name": "Olapic",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "olark": {
+      "name": "Olark",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "onesignal": {
+      "name": "Onesignal",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "optimizely": {
+      "name": "Optimizely",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "overloop": {
+      "name": "Overloop",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "pipedrive": {
+      "name": "Pipedrive",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "plausible": {
+      "name": "Plausible",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "plausible-analytics": {
+      "name": "Plausible Analytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "positionly": {
+      "name": "Positionly",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "posthog": {
+      "name": "Posthog",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "proofy": {
+      "name": "Proofy",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "prospect": {
+      "name": "Prospect",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "proton-mail-bridge": {
+      "name": "Proton Mail Bridge",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "pvy-analytics": {
+      "name": "Pvy Analytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "salesforce": {
+      "name": "Salesforce",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "segment": {
+      "name": "Segment",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "sendgrid": {
+      "name": "Sendgrid",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "simple-analytics": {
+      "name": "Simple Analytics",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "sparkcentral": {
+      "name": "Sparkcentral",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "sparkpost": {
+      "name": "Sparkpost",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "stalwart-mail-server": {
+      "name": "Stalwart Mail Server",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "supportkit": {
+      "name": "Supportkit",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "survicate": {
+      "name": "Survicate",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "tealium": {
+      "name": "Tealium",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "traackr": {
+      "name": "Traackr",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "trustpilot": {
+      "name": "Trustpilot",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "tuta-mail": {
+      "name": "Tuta Mail",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "twake-mail": {
+      "name": "Twake Mail",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "twenty-crm": {
+      "name": "Twenty Crm",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "typeform": {
+      "name": "Typeform",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "unbounce": {
+      "name": "Unbounce",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "user-testing": {
+      "name": "User Testing",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "uservoice": {
+      "name": "Uservoice",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "visual-website-optimizer": {
+      "name": "Visual Website Optimizer",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "vwo": {
+      "name": "Vwo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "walkme": {
+      "name": "Walkme",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "whalar": {
+      "name": "Whalar",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "woopra": {
+      "name": "Woopra",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "wufoo": {
+      "name": "Wufoo",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    },
+    "zendesk": {
+      "name": "Zendesk",
+      "keywords": [
+        "mkt",
+        "analytics",
+        "marketing",
+        "crm"
+      ]
+    }
+  }
+}

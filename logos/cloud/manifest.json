@@ -1,0 +1,4533 @@
+{
+  "name": "Cloud, Hosting & Infrastructure",
+  "description": "503 brand icons — Cloud, Hosting & Infrastructure",
+  "icons": {
+    "100tb": {
+      "name": "100tb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "3-scale": {
+      "name": "3 Scale",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "adobe-experience-platform": {
+      "name": "Adobe Experience Platform",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aeraki-mesh": {
+      "name": "Aeraki Mesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "afi-ai": {
+      "name": "Afi Ai",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ahrefs": {
+      "name": "Ahrefs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "akamai": {
+      "name": "Akamai",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "akana": {
+      "name": "Akana",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-cloud-container-service-for-kubernetes": {
+      "name": "Alibaba Cloud Container Service For Kubernetes",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-cloud-file-storage": {
+      "name": "Alibaba Cloud File Storage",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-cloud-file-storage-cpfs": {
+      "name": "Alibaba Cloud File Storage Cpfs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-cloud-function-compute": {
+      "name": "Alibaba Cloud Function Compute",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-nacos": {
+      "name": "Alibaba Nacos",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-sae": {
+      "name": "Alibaba Sae",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alibaba-tengine": {
+      "name": "Alibaba Tengine",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alluxio": {
+      "name": "Alluxio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "alternate-dns": {
+      "name": "Alternate Dns",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "amazon-ecs": {
+      "name": "Amazon Ecs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "amazon-elastic-block-store": {
+      "name": "Amazon Elastic Block Store",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "amazon-s3": {
+      "name": "Amazon S3",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "antrea": {
+      "name": "Antrea",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "apache-camel-k": {
+      "name": "Apache Camel K",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "apioak": {
+      "name": "Apioak",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "apisix": {
+      "name": "Apisix",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "appfog": {
+      "name": "Appfog",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "appwrite": {
+      "name": "Appwrite",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "armada": {
+      "name": "Armada",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "asus-cloud-infra": {
+      "name": "Asus Cloud Infra",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws": {
+      "name": "Aws",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-amplify": {
+      "name": "Aws Amplify",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-api-gateway": {
+      "name": "Aws Api Gateway",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-app-mesh": {
+      "name": "Aws App Mesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-appflow": {
+      "name": "Aws Appflow",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-appsync": {
+      "name": "Aws Appsync",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-athena": {
+      "name": "Aws Athena",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-aurora": {
+      "name": "Aws Aurora",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-backup": {
+      "name": "Aws Backup",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-batch": {
+      "name": "Aws Batch",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-certificate-manager": {
+      "name": "Aws Certificate Manager",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cloud-map": {
+      "name": "Aws Cloud Map",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cloudformation": {
+      "name": "Aws Cloudformation",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cloudfront": {
+      "name": "Aws Cloudfront",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cloudsearch": {
+      "name": "Aws Cloudsearch",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cloudtrail": {
+      "name": "Aws Cloudtrail",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cloudwatch": {
+      "name": "Aws Cloudwatch",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-codebuild": {
+      "name": "Aws Codebuild",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-codecommit": {
+      "name": "Aws Codecommit",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-codedeploy": {
+      "name": "Aws Codedeploy",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-codepipeline": {
+      "name": "Aws Codepipeline",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-codestar": {
+      "name": "Aws Codestar",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-cognito": {
+      "name": "Aws Cognito",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-config": {
+      "name": "Aws Config",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-documentdb": {
+      "name": "Aws Documentdb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-dynamodb": {
+      "name": "Aws Dynamodb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-ec2": {
+      "name": "Aws Ec2",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-ecs": {
+      "name": "Aws Ecs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-eks": {
+      "name": "Aws Eks",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-elastic-beanstalk": {
+      "name": "Aws Elastic Beanstalk",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-elastic-cache": {
+      "name": "Aws Elastic Cache",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-elasticache": {
+      "name": "Aws Elasticache",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-elb": {
+      "name": "Aws Elb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-eventbridge": {
+      "name": "Aws Eventbridge",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-fargate": {
+      "name": "Aws Fargate",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-glacier": {
+      "name": "Aws Glacier",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-glue": {
+      "name": "Aws Glue",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-iam": {
+      "name": "Aws Iam",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-keyspaces": {
+      "name": "Aws Keyspaces",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-kinesis": {
+      "name": "Aws Kinesis",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-kms": {
+      "name": "Aws Kms",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-lake-formation": {
+      "name": "Aws Lake Formation",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-lambda": {
+      "name": "Aws Lambda",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-lightsail": {
+      "name": "Aws Lightsail",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-mobilehub": {
+      "name": "Aws Mobilehub",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-mq": {
+      "name": "Aws Mq",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-msk": {
+      "name": "Aws Msk",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-neptune": {
+      "name": "Aws Neptune",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-open-search": {
+      "name": "Aws Open Search",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-opsworks": {
+      "name": "Aws Opsworks",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-quicksight": {
+      "name": "Aws Quicksight",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-rds": {
+      "name": "Aws Rds",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-redshift": {
+      "name": "Aws Redshift",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-route53": {
+      "name": "Aws Route53",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-s3": {
+      "name": "Aws S3",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-sam": {
+      "name": "Aws Sam",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-secrets-manager": {
+      "name": "Aws Secrets Manager",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-ses": {
+      "name": "Aws Ses",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-shield": {
+      "name": "Aws Shield",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-sns": {
+      "name": "Aws Sns",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-sqs": {
+      "name": "Aws Sqs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-step-functions": {
+      "name": "Aws Step Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-systems-manager": {
+      "name": "Aws Systems Manager",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-timestream": {
+      "name": "Aws Timestream",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-vpc": {
+      "name": "Aws Vpc",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-waf": {
+      "name": "Aws Waf",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "aws-xray": {
+      "name": "Aws Xray",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "azure": {
+      "name": "Azure",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "azure-api-management": {
+      "name": "Azure Api Management",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "azure-disk-storage": {
+      "name": "Azure Disk Storage",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "azure-dns": {
+      "name": "Azure Dns",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "azure-service-fabric": {
+      "name": "Azure Service Fabric",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "backend-ai": {
+      "name": "Backend Ai",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "baidu-cfc": {
+      "name": "Baidu Cfc",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "balena": {
+      "name": "Balena",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "balena-cloud": {
+      "name": "Balena Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "bfe": {
+      "name": "Bfe",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "bitballoon": {
+      "name": "Bitballoon",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "bluemix": {
+      "name": "Bluemix",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "bootc": {
+      "name": "Bootc",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "bunny-net": {
+      "name": "Bunny Net",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "capsule": {
+      "name": "Capsule",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "carina": {
+      "name": "Carina",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "catalyst-by-zoho": {
+      "name": "Catalyst By Zoho",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "chalice": {
+      "name": "Chalice",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "china-mobile-cloud-cnp": {
+      "name": "China Mobile Cloud Cnp",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "china-mobile-panji-paas": {
+      "name": "China Mobile Panji Paas",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "clevercloud": {
+      "name": "Clevercloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloud-native-build": {
+      "name": "Cloud Native Build",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloud-native-landscape": {
+      "name": "Cloud Native Landscape",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloudcasa": {
+      "name": "Cloudcasa",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloudflare": {
+      "name": "Cloudflare",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloudflare-workers": {
+      "name": "Cloudflare Workers",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloudinary": {
+      "name": "Cloudinary",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cloudlinux": {
+      "name": "Cloudlinux",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "clush-kube": {
+      "name": "Clush Kube",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "clusterhq": {
+      "name": "Clusterhq",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "clusternet": {
+      "name": "Clusternet",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "clusterpedia": {
+      "name": "Clusterpedia",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cni-genie": {
+      "name": "Cni Genie",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cocktail-cloud": {
+      "name": "Cocktail Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "commvault": {
+      "name": "Commvault",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "container-network-interface-cni": {
+      "name": "Container Network Interface Cni",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "container-storage-interface-csi": {
+      "name": "Container Storage Interface Csi",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "containership": {
+      "name": "Containership",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "contour": {
+      "name": "Contour",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "convox": {
+      "name": "Convox",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "coreos": {
+      "name": "Coreos",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cozystack": {
+      "name": "Cozystack",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cpanel": {
+      "name": "Cpanel",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cubefs": {
+      "name": "Cubefs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cubex": {
+      "name": "Cubex",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "cumulus": {
+      "name": "Cumulus",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dashbird": {
+      "name": "Dashbird",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "datacore-puls8": {
+      "name": "Datacore Puls8",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "datenlord": {
+      "name": "Datenlord",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "datera": {
+      "name": "Datera",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dcos": {
+      "name": "Dcos",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dell-emc": {
+      "name": "Dell Emc",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "desktop-kubernetes": {
+      "name": "Desktop Kubernetes",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "digital-ocean": {
+      "name": "Digital Ocean",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "digital-ocean-kubernetes": {
+      "name": "Digital Ocean Kubernetes",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "direktiv": {
+      "name": "Direktiv",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "divshot": {
+      "name": "Divshot",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dns-private-resolver": {
+      "name": "Dns Private Resolver",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dns-zone": {
+      "name": "Dns Zone",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dockerswarm": {
+      "name": "Dockerswarm",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dolphin-scheduler": {
+      "name": "Dolphin Scheduler",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dotcloud": {
+      "name": "Dotcloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dreamhost": {
+      "name": "Dreamhost",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "drivescale": {
+      "name": "Drivescale",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "dyndns": {
+      "name": "Dyndns",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "easegress": {
+      "name": "Easegress",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "easemesh": {
+      "name": "Easemesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "easystack-eks": {
+      "name": "Easystack Eks",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "edgio": {
+      "name": "Edgio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "elastic-cloud": {
+      "name": "Elastic Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "elasticbox": {
+      "name": "Elasticbox",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "emissary-ingress": {
+      "name": "Emissary Ingress",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "encore": {
+      "name": "Encore",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "engine-yard": {
+      "name": "Engine Yard",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "envoy-gateway": {
+      "name": "Envoy Gateway",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "eventmesh": {
+      "name": "Eventmesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "expontech": {
+      "name": "Expontech",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fabedge": {
+      "name": "Fabedge",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fastly": {
+      "name": "Fastly",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fdio": {
+      "name": "Fdio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "firebase": {
+      "name": "Firebase",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "firecracker": {
+      "name": "Firecracker",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fission": {
+      "name": "Fission",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "flannel": {
+      "name": "Flannel",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "flatcar": {
+      "name": "Flatcar",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "flocker": {
+      "name": "Flocker",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "flogo": {
+      "name": "Flogo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fluid": {
+      "name": "Fluid",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fly": {
+      "name": "Fly",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "frappe-cloud": {
+      "name": "Frappe Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fsm": {
+      "name": "Fsm",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "fuga-cloud": {
+      "name": "Fuga Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gandi": {
+      "name": "Gandi",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gardener": {
+      "name": "Gardener",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "giantswarm": {
+      "name": "Giantswarm",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "glasnostic": {
+      "name": "Glasnostic",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gloo": {
+      "name": "Gloo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gloomesh": {
+      "name": "Gloomesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gluster": {
+      "name": "Gluster",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "godaddy": {
+      "name": "Godaddy",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "godel-scheduler": {
+      "name": "Godel Scheduler",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud": {
+      "name": "Google Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud-composer": {
+      "name": "Google Cloud Composer",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud-functions": {
+      "name": "Google Cloud Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud-platform": {
+      "name": "Google Cloud Platform",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud-run": {
+      "name": "Google Cloud Run",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud-spanner": {
+      "name": "Google Cloud Spanner",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-cloud-storage": {
+      "name": "Google Cloud Storage",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "google-persistent-disk": {
+      "name": "Google Persistent Disk",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "graphcool": {
+      "name": "Graphcool",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gravitee": {
+      "name": "Gravitee",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "grey-matter": {
+      "name": "Grey Matter",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "guardi-core-centra": {
+      "name": "Guardi Core Centra",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "gvisor": {
+      "name": "Gvisor",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "h3-c-cloud-os": {
+      "name": "H3 C Cloud Os",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hami": {
+      "name": "Hami",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hango": {
+      "name": "Hango",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hasura": {
+      "name": "Hasura",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hasura-graphqlengine": {
+      "name": "Hasura Graphqlengine",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "heroku": {
+      "name": "Heroku",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "heroku-redis": {
+      "name": "Heroku Redis",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "higress": {
+      "name": "Higress",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hikube": {
+      "name": "Hikube",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hostgator": {
+      "name": "Hostgator",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "huawei-cloud-container-engine-cce": {
+      "name": "Huawei Cloud Container Engine Cce",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "huawei-functionstage": {
+      "name": "Huawei Functionstage",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hwameistor": {
+      "name": "Hwameistor",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "hyperlight": {
+      "name": "Hyperlight",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ibm-cloud": {
+      "name": "Ibm Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ibm-kubernetes": {
+      "name": "Ibm Kubernetes",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ibm-storage": {
+      "name": "Ibm Storage",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ibmcloud-codeengine": {
+      "name": "Ibmcloud Codeengine",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ibmcloud-functions": {
+      "name": "Ibmcloud Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "inclavare": {
+      "name": "Inclavare",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "infinidat": {
+      "name": "Infinidat",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "infoscale": {
+      "name": "Infoscale",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "inlets": {
+      "name": "Inlets",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "intello": {
+      "name": "Intello",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "interlink": {
+      "name": "Interlink",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "iomesh": {
+      "name": "Iomesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ionir": {
+      "name": "Ionir",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "iron": {
+      "name": "Iron",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "isscloud": {
+      "name": "Isscloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "isulad": {
+      "name": "Isulad",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "jelastic": {
+      "name": "Jelastic",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "jsdelivr": {
+      "name": "Jsdelivr",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "juicefs": {
+      "name": "Juicefs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "juju": {
+      "name": "Juju",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k0rdent": {
+      "name": "K0rdent",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k0rdent-logo-1": {
+      "name": "K0rdent Logo 1",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k0s-logo-2025": {
+      "name": "K0s Logo 2025",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k3k": {
+      "name": "K3k",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k8gb": {
+      "name": "K8gb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k8s-the-easier-way": {
+      "name": "K8s The Easier Way",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "k8up": {
+      "name": "K8up",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kanister": {
+      "name": "Kanister",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "karmada": {
+      "name": "Karmada",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kasten": {
+      "name": "Kasten",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kata": {
+      "name": "Kata",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "katalyst": {
+      "name": "Katalyst",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kcp": {
+      "name": "Kcp",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "keycdn": {
+      "name": "Keycdn",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kilo": {
+      "name": "Kilo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kind": {
+      "name": "Kind",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kinvey": {
+      "name": "Kinvey",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kloudless": {
+      "name": "Kloudless",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kmesh": {
+      "name": "Kmesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "knative": {
+      "name": "Knative",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "knix": {
+      "name": "Knix",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kontena": {
+      "name": "Kontena",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "koyeb": {
+      "name": "Koyeb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "krustlet": {
+      "name": "Krustlet",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kuadrant": {
+      "name": "Kuadrant",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kube-green": {
+      "name": "Kube Green",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kube-ovn": {
+      "name": "Kube Ovn",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kube-router": {
+      "name": "Kube Router",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kube-rs": {
+      "name": "Kube Rs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubeadmiral": {
+      "name": "Kubeadmiral",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubeasz": {
+      "name": "Kubeasz",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubebrain": {
+      "name": "Kubebrain",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubeclipper": {
+      "name": "Kubeclipper",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubefleet": {
+      "name": "Kubefleet",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubegateway": {
+      "name": "Kubegateway",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubekey": {
+      "name": "Kubekey",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubero": {
+      "name": "Kubero",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubeservice-stack": {
+      "name": "Kubeservice Stack",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubeslice": {
+      "name": "Kubeslice",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubesphere": {
+      "name": "Kubesphere",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubespray": {
+      "name": "Kubespray",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kubevip": {
+      "name": "Kubevip",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kuma-stacked": {
+      "name": "Kuma Stacked",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kured": {
+      "name": "Kured",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kurl": {
+      "name": "Kurl",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kusk": {
+      "name": "Kusk",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kwok": {
+      "name": "Kwok",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "kyma": {
+      "name": "Kyma",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "layotto": {
+      "name": "Layotto",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "lets-cloud": {
+      "name": "Lets Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ligato": {
+      "name": "Ligato",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "lima": {
+      "name": "Lima",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "linkerd": {
+      "name": "Linkerd",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "linode": {
+      "name": "Linode",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "linstor": {
+      "name": "Linstor",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "logo-red-hat-openshift-dedicated-a-standard-rgb": {
+      "name": "Logo Red Hat Openshift Dedicated A Standard Rgb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "losant": {
+      "name": "Losant",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "loxilb": {
+      "name": "Loxilb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "lumigo": {
+      "name": "Lumigo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "lunar-dev": {
+      "name": "Lunar Dev",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "lxd": {
+      "name": "Lxd",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mantech-accordion": {
+      "name": "Mantech Accordion",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mantl": {
+      "name": "Mantl",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mapbox": {
+      "name": "Mapbox",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mapzen": {
+      "name": "Mapzen",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "maxcdn": {
+      "name": "Maxcdn",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "membrane": {
+      "name": "Membrane",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "merbridge": {
+      "name": "Merbridge",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mesos": {
+      "name": "Mesos",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mesosphere": {
+      "name": "Mesosphere",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "metalstack-cloud": {
+      "name": "Metalstack Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "microk8s": {
+      "name": "Microk8s",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "microsoft-sharepoint": {
+      "name": "Microsoft Sharepoint",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "midway": {
+      "name": "Midway",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "minikube": {
+      "name": "Minikube",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "modulus": {
+      "name": "Modulus",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "moosefs": {
+      "name": "Moosefs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "morpheus": {
+      "name": "Morpheus",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "mosn-mosn": {
+      "name": "Mosn Mosn",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "msap-ai": {
+      "name": "Msap Ai",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "multipass": {
+      "name": "Multipass",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "multus": {
+      "name": "Multus",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "namecheap": {
+      "name": "Namecheap",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "netease-cloud-music": {
+      "name": "Netease Cloud Music",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "netflix-oss-eureka": {
+      "name": "Netflix Oss Eureka",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "netflix-oss-zuul": {
+      "name": "Netflix Oss Zuul",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "netlify": {
+      "name": "Netlify",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "netlify-functions": {
+      "name": "Netlify Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "neverinstall": {
+      "name": "Neverinstall",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nhost": {
+      "name": "Nhost",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nia-k-paas": {
+      "name": "Nia K Paas",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nimbella": {
+      "name": "Nimbella",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nitric": {
+      "name": "Nitric",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nocode": {
+      "name": "Nocode",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nodejitsu": {
+      "name": "Nodejitsu",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nodelambda": {
+      "name": "Nodelambda",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nokv": {
+      "name": "Nokv",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nomad": {
+      "name": "Nomad",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nova": {
+      "name": "Nova",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "now": {
+      "name": "Now",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nuagenetworks": {
+      "name": "Nuagenetworks",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nuclio": {
+      "name": "Nuclio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "nuweba": {
+      "name": "Nuweba",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "oci-runc": {
+      "name": "Oci Runc",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "octodns": {
+      "name": "Octodns",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "omada-cloud": {
+      "name": "Omada Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ondat": {
+      "name": "Ondat",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "open-cloud": {
+      "name": "Open Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "open-cluster-management": {
+      "name": "Open Cluster Management",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "open-service-mesh": {
+      "name": "Open Service Mesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "open-v-switch": {
+      "name": "Open V Switch",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openatom-nestos-kubernetes": {
+      "name": "Openatom Nestos Kubernetes",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openebs": {
+      "name": "Openebs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openelb-io": {
+      "name": "Openelb Io",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openfaas": {
+      "name": "Openfaas",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openfunction": {
+      "name": "Openfunction",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openio": {
+      "name": "Openio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openresty": {
+      "name": "Openresty",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "opensandbox": {
+      "name": "Opensandbox",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "opensdn": {
+      "name": "Opensdn",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "opensergo": {
+      "name": "Opensergo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openshift": {
+      "name": "Openshift",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openstack": {
+      "name": "Openstack",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "openstack-swift": {
+      "name": "Openstack Swift",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "oracle-cloud": {
+      "name": "Oracle Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "oracle-functions": {
+      "name": "Oracle Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "oras": {
+      "name": "Oras",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "orka": {
+      "name": "Orka",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "orshot": {
+      "name": "Orshot",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ovn-kubernetes": {
+      "name": "Ovn Kubernetes",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "oxia": {
+      "name": "Oxia",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "paasta": {
+      "name": "Paasta",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pagekite": {
+      "name": "Pagekite",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "palette": {
+      "name": "Palette",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "parse": {
+      "name": "Parse",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "peer5": {
+      "name": "Peer5",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pengyun": {
+      "name": "Pengyun",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pipeline-ai": {
+      "name": "Pipeline Ai",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pipy": {
+      "name": "Pipy",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "piraeus": {
+      "name": "Piraeus",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "platform-sh": {
+      "name": "Platform Sh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pocket-base": {
+      "name": "Pocket Base",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "portworx": {
+      "name": "Portworx",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "prisma-cloud-palo-alto": {
+      "name": "Prisma Cloud Palo Alto",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "project-calico": {
+      "name": "Project Calico",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "project-velero": {
+      "name": "Project Velero",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "protego": {
+      "name": "Protego",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "proxmox": {
+      "name": "Proxmox",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pub-nub-functions": {
+      "name": "Pub Nub Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "pusher": {
+      "name": "Pusher",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "qingstor": {
+      "name": "Qingstor",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "qumulo": {
+      "name": "Qumulo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "rackspace": {
+      "name": "Rackspace",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "railway": {
+      "name": "Railway",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "reactive-interaction-gateway": {
+      "name": "Reactive Interaction Gateway",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "red-hat-open-shift": {
+      "name": "Red Hat Open Shift",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "red-hat-openshift-ibm-cloud": {
+      "name": "Red Hat Openshift Ibm Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "redspread": {
+      "name": "Redspread",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "reindex": {
+      "name": "Reindex",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "render": {
+      "name": "Render",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "ring": {
+      "name": "Ring",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "rke2": {
+      "name": "Rke2",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "rkt": {
+      "name": "Rkt",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "robin-systems": {
+      "name": "Robin Systems",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "saaras": {
+      "name": "Saaras",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "salad": {
+      "name": "Salad",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "samsung-cloud": {
+      "name": "Samsung Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sandstone": {
+      "name": "Sandstone",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sangfor": {
+      "name": "Sangfor",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "scaledrone": {
+      "name": "Scaledrone",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "scaleflash": {
+      "name": "Scaleflash",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "scalingo": {
+      "name": "Scalingo",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "scaphold": {
+      "name": "Scaphold",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "scar": {
+      "name": "Scar",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "secloudit": {
+      "name": "Secloudit",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "second-state-functions": {
+      "name": "Second State Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "section": {
+      "name": "Section",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sectionio": {
+      "name": "Sectionio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sentinel": {
+      "name": "Sentinel",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sermant": {
+      "name": "Sermant",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "serveless": {
+      "name": "Serveless",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "serverless": {
+      "name": "Serverless",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "serverless-devs": {
+      "name": "Serverless Devs",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "service-mesh-interface": {
+      "name": "Service Mesh Interface",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "service-mesh-performance": {
+      "name": "Service Mesh Performance",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "shturval": {
+      "name": "Shturval",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sighup-distribution": {
+      "name": "Sighup Distribution",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "simplyblock": {
+      "name": "Simplyblock",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "singularity": {
+      "name": "Singularity",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "skipper": {
+      "name": "Skipper",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "slappforge-sigma": {
+      "name": "Slappforge Sigma",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "slime": {
+      "name": "Slime",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "slimfaas": {
+      "name": "Slimfaas",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "slurm": {
+      "name": "Slurm",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "smartos": {
+      "name": "Smartos",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "soda-foundation": {
+      "name": "Soda Foundation",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "soldera": {
+      "name": "Soldera",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sonarqube-cloud": {
+      "name": "Sonarqube Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sparta": {
+      "name": "Sparta",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "spiderpool": {
+      "name": "Spiderpool",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "spring-cloud-function": {
+      "name": "Spring Cloud Function",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sst": {
+      "name": "Sst",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "stackery": {
+      "name": "Stackery",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "stacksmith": {
+      "name": "Stacksmith",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "stackstorm": {
+      "name": "Stackstorm",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "standard-library": {
+      "name": "Standard Library",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "starlingx": {
+      "name": "Starlingx",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "stash-by-apps-code": {
+      "name": "Stash By Apps Code",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "statefun": {
+      "name": "Statefun",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "storpool": {
+      "name": "Storpool",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "stratovirt": {
+      "name": "Stratovirt",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "stunner": {
+      "name": "Stunner",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "submariner": {
+      "name": "Submariner",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "supabase": {
+      "name": "Supabase",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "supergiant": {
+      "name": "Supergiant",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "superplane": {
+      "name": "Superplane",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "surge": {
+      "name": "Surge",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "sysbox": {
+      "name": "Sysbox",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "talos-linux": {
+      "name": "Talos Linux",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tarook": {
+      "name": "Tarook",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tata-vayu": {
+      "name": "Tata Vayu",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tectonic": {
+      "name": "Tectonic",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tencent-cloud-serverless-cloud-function": {
+      "name": "Tencent Cloud Serverless Cloud Function",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "threat-stack": {
+      "name": "Threat Stack",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "thundra": {
+      "name": "Thundra",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "traefik-mesh": {
+      "name": "Traefik Mesh",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "trilio": {
+      "name": "Trilio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "triton-object-storage": {
+      "name": "Triton Object Storage",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "truenas": {
+      "name": "Truenas",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tsb": {
+      "name": "Tsb",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tsuru": {
+      "name": "Tsuru",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "tutum": {
+      "name": "Tutum",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "twilio": {
+      "name": "Twilio",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "twilio-functions": {
+      "name": "Twilio Functions",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "typhoon": {
+      "name": "Typhoon",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "urunc": {
+      "name": "Urunc",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "vercel": {
+      "name": "Vercel",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "vineyard": {
+      "name": "Vineyard",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "virtual-kubelet": {
+      "name": "Virtual Kubelet",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "vmware-nsx": {
+      "name": "Vmware Nsx",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "volcano": {
+      "name": "Volcano",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "vultr": {
+      "name": "Vultr",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "wasmedge": {
+      "name": "Wasmedge",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "weave": {
+      "name": "Weave",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "webiny": {
+      "name": "Webiny",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "webmin": {
+      "name": "Webmin",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "webtask": {
+      "name": "Webtask",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "welkin": {
+      "name": "Welkin",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "wiredtree": {
+      "name": "Wiredtree",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "workflow": {
+      "name": "Workflow",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "wpengine": {
+      "name": "Wpengine",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "wso2": {
+      "name": "Wso2",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "xline": {
+      "name": "Xline",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "xsky": {
+      "name": "Xsky",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "yandex-cloud": {
+      "name": "Yandex Cloud",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "yanrong": {
+      "name": "Yanrong",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "yellowdog": {
+      "name": "Yellowdog",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "zeabur": {
+      "name": "Zeabur",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "zeit": {
+      "name": "Zeit",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    "zenko": {
+      "name": "Zenko",
+      "keywords": [
+        "cloud",
+        "cloud",
+        "hosting",
+        "infrastructure"
+      ]
+    }
+  }
+}

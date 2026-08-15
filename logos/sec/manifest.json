@@ -1,0 +1,1422 @@
+{
+  "name": "Security & Identity",
+  "description": "177 brand icons — Security & Identity",
+  "icons": {
+    "1password": {
+      "name": "1password",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "airlock": {
+      "name": "Airlock",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "airvpn": {
+      "name": "Airvpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "alcide": {
+      "name": "Alcide",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "andotp": {
+      "name": "Andotp",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "apiclarity": {
+      "name": "Apiclarity",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "apolicy": {
+      "name": "Apolicy",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "aserto": {
+      "name": "Aserto",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "athenz": {
+      "name": "Athenz",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "auth-js": {
+      "name": "Auth Js",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "auth0": {
+      "name": "Auth0",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "authing": {
+      "name": "Authing",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "authy": {
+      "name": "Authy",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "azirevpn": {
+      "name": "Azirevpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "azure-firewall": {
+      "name": "Azure Firewall",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "bank-vaults": {
+      "name": "Bank Vaults",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "better-auth": {
+      "name": "Better Auth",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "bitwarden": {
+      "name": "Bitwarden",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "blackduck": {
+      "name": "Blackduck",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "bloombase": {
+      "name": "Bloombase",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "bpfman": {
+      "name": "Bpfman",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "bugcrowd": {
+      "name": "Bugcrowd",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "capsule8": {
+      "name": "Capsule8",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "cartography": {
+      "name": "Cartography",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "casdoor": {
+      "name": "Casdoor",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "cedar": {
+      "name": "Cedar",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "cerbos": {
+      "name": "Cerbos",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "certbot": {
+      "name": "Certbot",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "checkov": {
+      "name": "Checkov",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "chef-inspec": {
+      "name": "Chef Inspec",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "china-mobile-cloud-cas": {
+      "name": "China Mobile Cloud Cas",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "clair": {
+      "name": "Clair",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "clerk": {
+      "name": "Clerk",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "cloudmatos": {
+      "name": "Cloudmatos",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "community-bouncy-castle": {
+      "name": "Community Bouncy Castle",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "confidential-containers": {
+      "name": "Confidential Containers",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "conjur": {
+      "name": "Conjur",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "containerssh": {
+      "name": "Containerssh",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "copa": {
+      "name": "Copa",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "curiefense": {
+      "name": "Curiefense",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "dashlane": {
+      "name": "Dashlane",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "datica": {
+      "name": "Datica",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "dex": {
+      "name": "Dex",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "dex-auth": {
+      "name": "Dex Auth",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "digidentity": {
+      "name": "Digidentity",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "dotenvx": {
+      "name": "Dotenvx",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "ejbca-community": {
+      "name": "Ejbca Community",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "ente-auth": {
+      "name": "Ente Auth",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "expressvpn": {
+      "name": "Expressvpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "external-secrets": {
+      "name": "External Secrets",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "fairwinds-insights": {
+      "name": "Fairwinds Insights",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "firewalla": {
+      "name": "Firewalla",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "fugue": {
+      "name": "Fugue",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "geetest": {
+      "name": "Geetest",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "gitguardian": {
+      "name": "Gitguardian",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "gnupg": {
+      "name": "Gnupg",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "google-authenticator": {
+      "name": "Google Authenticator",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "grafeas": {
+      "name": "Grafeas",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "hacker-one": {
+      "name": "Hacker One",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "hcaptcha": {
+      "name": "Hcaptcha",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "hexa": {
+      "name": "Hexa",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "in-toto": {
+      "name": "In Toto",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "jetstack-cert-manager": {
+      "name": "Jetstack Cert Manager",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "jwt": {
+      "name": "Jwt",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "keepassdx": {
+      "name": "Keepassdx",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "keepassxc": {
+      "name": "Keepassxc",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "keeper-security": {
+      "name": "Keeper Security",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "keybase": {
+      "name": "Keybase",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "keycloak": {
+      "name": "Keycloak",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "keylime": {
+      "name": "Keylime",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kics": {
+      "name": "Kics",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kube-bench": {
+      "name": "Kube Bench",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kube-hunter": {
+      "name": "Kube Hunter",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kubearmor": {
+      "name": "Kubearmor",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kubelinter": {
+      "name": "Kubelinter",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kubescape": {
+      "name": "Kubescape",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kubewarden": {
+      "name": "Kubewarden",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "kyverno": {
+      "name": "Kyverno",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "lastpass": {
+      "name": "Lastpass",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "letsencrypt": {
+      "name": "Letsencrypt",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "matano": {
+      "name": "Matano",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "mcafee": {
+      "name": "Mcafee",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "melody-auth": {
+      "name": "Melody Auth",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "metarget": {
+      "name": "Metarget",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "mondoo": {
+      "name": "Mondoo",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "mozilla-vpn": {
+      "name": "Mozilla Vpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "mullvad-vpn": {
+      "name": "Mullvad Vpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "neuvector": {
+      "name": "Neuvector",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "nordvpn": {
+      "name": "Nordvpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "notary-project": {
+      "name": "Notary Project",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "oauth": {
+      "name": "Oauth",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "okta": {
+      "name": "Okta",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "opa": {
+      "name": "Opa",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "opal": {
+      "name": "Opal",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "open-policy-containers": {
+      "name": "Open Policy Containers",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "openbugbounty": {
+      "name": "Openbugbounty",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "openfga": {
+      "name": "Openfga",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "openscap": {
+      "name": "Openscap",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "openvpn": {
+      "name": "Openvpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "orcasec": {
+      "name": "Orcasec",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "ory-hydra": {
+      "name": "Ory Hydra",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "osquery": {
+      "name": "Osquery",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "ovpn": {
+      "name": "Ovpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "oxeye": {
+      "name": "Oxeye",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "paladin-cloud": {
+      "name": "Paladin Cloud",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "paralus": {
+      "name": "Paralus",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "parrot-security": {
+      "name": "Parrot Security",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "parsec": {
+      "name": "Parsec",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "passage": {
+      "name": "Passage",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "passbolt": {
+      "name": "Passbolt",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "passport": {
+      "name": "Passport",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "password-pusher": {
+      "name": "Password Pusher",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "permify": {
+      "name": "Permify",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "pfsense": {
+      "name": "Pfsense",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "pinniped": {
+      "name": "Pinniped",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "pipelock": {
+      "name": "Pipelock",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "pluto": {
+      "name": "Pluto",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "pomerium": {
+      "name": "Pomerium",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "portshift": {
+      "name": "Portshift",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "privadovpn": {
+      "name": "Privadovpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "project-sonobuoy": {
+      "name": "Project Sonobuoy",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "pvy-vpn": {
+      "name": "Pvy Vpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "qingteng": {
+      "name": "Qingteng",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "qnap-firewall": {
+      "name": "Qnap Firewall",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "qnap-vpn": {
+      "name": "Qnap Vpn",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "ratify": {
+      "name": "Ratify",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "rbac-lookup": {
+      "name": "Rbac Lookup",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "rbac-manager": {
+      "name": "Rbac Manager",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "recaptcha": {
+      "name": "Recaptcha",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "rsa": {
+      "name": "Rsa",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "rudder": {
+      "name": "Rudder",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "scribe": {
+      "name": "Scribe",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "securecodebox": {
+      "name": "Securecodebox",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "security-onion": {
+      "name": "Security Onion",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "signserver-community": {
+      "name": "Signserver Community",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "sigstore": {
+      "name": "Sigstore",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "slimtoolkit": {
+      "name": "Slimtoolkit",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "snyk": {
+      "name": "Snyk",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "social-security-administration": {
+      "name": "Social Security Administration",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "sops": {
+      "name": "Sops",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "spiffe": {
+      "name": "Spiffe",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "spire": {
+      "name": "Spire",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "spring-security": {
+      "name": "Spring Security",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "spyderbat": {
+      "name": "Spyderbat",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "sso": {
+      "name": "Sso",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "stackhawk": {
+      "name": "Stackhawk",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "stackrox": {
+      "name": "Stackrox",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "stormpath": {
+      "name": "Stormpath",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "stytch": {
+      "name": "Stytch",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "supertokens": {
+      "name": "Supertokens",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "symantec": {
+      "name": "Symantec",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "sysdig-secure": {
+      "name": "Sysdig Secure",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tailscale": {
+      "name": "Tailscale",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "teller": {
+      "name": "Teller",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tensor": {
+      "name": "Tensor",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "terrascan": {
+      "name": "Terrascan",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tesseral": {
+      "name": "Tesseral",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tetragon-logo-wormark": {
+      "name": "Tetragon Logo Wormark",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "the-update-framework-tuf": {
+      "name": "The Update Framework Tuf",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "threatmapper": {
+      "name": "Threatmapper",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tokenetes": {
+      "name": "Tokenetes",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "topaz": {
+      "name": "Topaz",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tor": {
+      "name": "Tor",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tracee": {
+      "name": "Tracee",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tuta": {
+      "name": "Tuta",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "tutanota": {
+      "name": "Tutanota",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "vaddy": {
+      "name": "Vaddy",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "varmor": {
+      "name": "Varmor",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "vault": {
+      "name": "Vault",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "veinmind": {
+      "name": "Veinmind",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "white-source": {
+      "name": "White Source",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "wireguard": {
+      "name": "Wireguard",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "wireguard-transparent": {
+      "name": "Wireguard Transparent",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "workos": {
+      "name": "Workos",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "yubico": {
+      "name": "Yubico",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "zerotier": {
+      "name": "Zerotier",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    },
+    "zettaset": {
+      "name": "Zettaset",
+      "keywords": [
+        "sec",
+        "security",
+        "identity"
+      ]
+    }
+  }
+}

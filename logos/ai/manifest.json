@@ -1,0 +1,996 @@
+{
+  "name": "AI & Machine Learning",
+  "description": "110 brand icons — AI & Machine Learning",
+  "icons": {
+    "ai": {
+      "name": "Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "ai-dungeon": {
+      "name": "Ai Dungeon",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "ai-on-the-edge-device": {
+      "name": "Ai On The Edge Device",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "amazon-alexa": {
+      "name": "Amazon Alexa",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "amazon-q": {
+      "name": "Amazon Q",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "anaconda": {
+      "name": "Anaconda",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "anything-llm": {
+      "name": "Anything Llm",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "api-ai": {
+      "name": "Api Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "basewell": {
+      "name": "Basewell",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "bolt": {
+      "name": "Bolt",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "bons-ai": {
+      "name": "Bons Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "brainjs": {
+      "name": "Brainjs",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "buildship": {
+      "name": "Buildship",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "caffe2": {
+      "name": "Caffe2",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "cerebras": {
+      "name": "Cerebras",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "chatgpt": {
+      "name": "Chatgpt",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "chatpad-ai": {
+      "name": "Chatpad Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "claude": {
+      "name": "Claude",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "claude-ai": {
+      "name": "Claude Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "codellm": {
+      "name": "Codellm",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "codemod": {
+      "name": "Codemod",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "codeproject-ai-server": {
+      "name": "Codeproject Ai Server",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "coderabbit": {
+      "name": "Coderabbit",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "codex": {
+      "name": "Codex",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "cody": {
+      "name": "Cody",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "cohere": {
+      "name": "Cohere",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "conductor": {
+      "name": "Conductor",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "danfo": {
+      "name": "Danfo",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "data-ai": {
+      "name": "Data Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "deepseek": {
+      "name": "Deepseek",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "dialogflow": {
+      "name": "Dialogflow",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "fastgpt": {
+      "name": "Fastgpt",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "firebase-studio": {
+      "name": "Firebase Studio",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "firecrawl": {
+      "name": "Firecrawl",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "floydhub": {
+      "name": "Floydhub",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "github-copilot": {
+      "name": "Github Copilot",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "glide": {
+      "name": "Glide",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "google-assistant": {
+      "name": "Google Assistant",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "google-bard": {
+      "name": "Google Bard",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "google-gemini": {
+      "name": "Google Gemini",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "google-palm": {
+      "name": "Google Palm",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "gpt4free": {
+      "name": "Gpt4free",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "gradio": {
+      "name": "Gradio",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "granola": {
+      "name": "Granola",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "grid-ai": {
+      "name": "Grid Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "grok": {
+      "name": "Grok",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "groq": {
+      "name": "Groq",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "hugging-face": {
+      "name": "Hugging Face",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "hume-ai": {
+      "name": "Hume Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "inflection-ai": {
+      "name": "Inflection Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "intlayer": {
+      "name": "Intlayer",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "invoke-ai": {
+      "name": "Invoke Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "jupyter": {
+      "name": "Jupyter",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "kaggle": {
+      "name": "Kaggle",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "kilo-code": {
+      "name": "Kilo Code",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "kimi": {
+      "name": "Kimi",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "kimi-ai": {
+      "name": "Kimi Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "langchain": {
+      "name": "Langchain",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "leedlime": {
+      "name": "Leedlime",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "lemonade-ai": {
+      "name": "Lemonade Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "litellm": {
+      "name": "Litellm",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "litlellm": {
+      "name": "Litlellm",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "llmgateway": {
+      "name": "Llmgateway",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "locofy": {
+      "name": "Locofy",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "lovable": {
+      "name": "Lovable",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "manus": {
+      "name": "Manus",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "matplotlib": {
+      "name": "Matplotlib",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "mend-ai": {
+      "name": "Mend Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "microsoft-copilot": {
+      "name": "Microsoft Copilot",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "midday": {
+      "name": "Midday",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "midjourney": {
+      "name": "Midjourney",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "mindsdb": {
+      "name": "Mindsdb",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "mistral-ai": {
+      "name": "Mistral Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "model-context-protocol": {
+      "name": "Model Context Protocol",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "moonshot-ai": {
+      "name": "Moonshot Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "nanonets": {
+      "name": "Nanonets",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "nextbillion-ai": {
+      "name": "Nextbillion Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "numpy": {
+      "name": "Numpy",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "observer-ai": {
+      "name": "Observer Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "ollama": {
+      "name": "Ollama",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "openai": {
+      "name": "Openai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "openclaw": {
+      "name": "Openclaw",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "opencode": {
+      "name": "Opencode",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "opencv": {
+      "name": "Opencv",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "openrouter": {
+      "name": "Openrouter",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "pandas": {
+      "name": "Pandas",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "paperclip-ai": {
+      "name": "Paperclip Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "paperless-gpt": {
+      "name": "Paperless Gpt",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "perplexity-ai": {
+      "name": "Perplexity Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "poolside-ai": {
+      "name": "Poolside Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "poper": {
+      "name": "Poper",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "pvy-ai": {
+      "name": "Pvy Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "pytorch": {
+      "name": "Pytorch",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "qwen": {
+      "name": "Qwen",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "replicate": {
+      "name": "Replicate",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "runway": {
+      "name": "Runway",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "sarvam": {
+      "name": "Sarvam",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "seaborn": {
+      "name": "Seaborn",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "stability-ai": {
+      "name": "Stability Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "streamlit": {
+      "name": "Streamlit",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "suno": {
+      "name": "Suno",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "tembo": {
+      "name": "Tembo",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "tensorflow": {
+      "name": "Tensorflow",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "together-ai": {
+      "name": "Together Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "v0": {
+      "name": "V0",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "vllm": {
+      "name": "Vllm",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "x-ai": {
+      "name": "X Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    },
+    "z-ai": {
+      "name": "Z Ai",
+      "keywords": [
+        "ai",
+        "ai",
+        "machine",
+        "learning"
+      ]
+    }
+  }
+}

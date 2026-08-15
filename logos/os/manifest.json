@@ -1,0 +1,996 @@
+{
+  "name": "OS, Platforms & Browsers",
+  "description": "110 brand icons — OS, Platforms & Browsers",
+  "icons": {
+    "aix": {
+      "name": "Aix",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "alma-linux": {
+      "name": "Alma Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "alpinelinux": {
+      "name": "Alpinelinux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "android": {
+      "name": "Android",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "android-vertical": {
+      "name": "Android Vertical",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "apple-app-store": {
+      "name": "Apple App Store",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "arc": {
+      "name": "Arc",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "archlinux": {
+      "name": "Archlinux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "arduino": {
+      "name": "Arduino",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "aroz-os": {
+      "name": "Aroz Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "artix-linux": {
+      "name": "Artix Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "asahi-linux": {
+      "name": "Asahi Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "brave": {
+      "name": "Brave",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "bsd": {
+      "name": "Bsd",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "cachyos-linux": {
+      "name": "Cachyos Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "centos": {
+      "name": "Centos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "chimera-linux": {
+      "name": "Chimera Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "chrome": {
+      "name": "Chrome",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "chrome-web-store": {
+      "name": "Chrome Web Store",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "chromium": {
+      "name": "Chromium",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "css-new": {
+      "name": "Css New",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "debian": {
+      "name": "Debian",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "debian-linux": {
+      "name": "Debian Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "duckduckgo": {
+      "name": "Duckduckgo",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "e-os": {
+      "name": "E Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "elementary": {
+      "name": "Elementary",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "elementaryos": {
+      "name": "Elementaryos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "eliza-os": {
+      "name": "Eliza Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "endeavouros": {
+      "name": "Endeavouros",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "endeavouros-linux": {
+      "name": "Endeavouros Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "f-droid": {
+      "name": "F Droid",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "fedora": {
+      "name": "Fedora",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "finder": {
+      "name": "Finder",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "firefox": {
+      "name": "Firefox",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "flatpak": {
+      "name": "Flatpak",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "freebsd": {
+      "name": "Freebsd",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "fuchsia": {
+      "name": "Fuchsia",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "galliumos": {
+      "name": "Galliumos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "garuda-linux": {
+      "name": "Garuda Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "gentoo-linux": {
+      "name": "Gentoo Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "gnome": {
+      "name": "Gnome",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "gnu": {
+      "name": "Gnu",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "gnu-net": {
+      "name": "Gnu Net",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "google-container-optimized-os": {
+      "name": "Google Container Optimized Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "google-play": {
+      "name": "Google Play",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "google-tv": {
+      "name": "Google Tv",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "grapheneos": {
+      "name": "Grapheneos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "haiku": {
+      "name": "Haiku",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "haiku-os": {
+      "name": "Haiku Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "homedock-os": {
+      "name": "Homedock Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "homekit": {
+      "name": "Homekit",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "internetexplorer": {
+      "name": "Internetexplorer",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "iode-os": {
+      "name": "Iode Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "ios": {
+      "name": "Ios",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "kaios": {
+      "name": "Kaios",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "kali-linux": {
+      "name": "Kali Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "kde": {
+      "name": "Kde",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "kubuntu-linux": {
+      "name": "Kubuntu Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linux": {
+      "name": "Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linux-containers-lxc": {
+      "name": "Linux Containers Lxc",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linux-mint": {
+      "name": "Linux Mint",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linux-professional-institute": {
+      "name": "Linux Professional Institute",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linux-tux": {
+      "name": "Linux Tux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linux-update-dashboard": {
+      "name": "Linux Update Dashboard",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linuxdo": {
+      "name": "Linuxdo",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linuxgsm": {
+      "name": "Linuxgsm",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linuxserver": {
+      "name": "Linuxserver",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "linuxserver-io": {
+      "name": "Linuxserver Io",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "macos": {
+      "name": "Macos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "macosx": {
+      "name": "Macosx",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "mageia": {
+      "name": "Mageia",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "manjaro": {
+      "name": "Manjaro",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "manjaro-linux": {
+      "name": "Manjaro Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "microsoft-edge": {
+      "name": "Microsoft Edge",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "microsoft-windows": {
+      "name": "Microsoft Windows",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "mx-linux": {
+      "name": "Mx Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "netbsd": {
+      "name": "Netbsd",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "nixos": {
+      "name": "Nixos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "nobara": {
+      "name": "Nobara",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "nobara-linux": {
+      "name": "Nobara Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "nodeos": {
+      "name": "Nodeos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "opera": {
+      "name": "Opera",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "parrotos": {
+      "name": "Parrotos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "popos": {
+      "name": "Popos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "postmarketos": {
+      "name": "Postmarketos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "prozilla-os": {
+      "name": "Prozilla Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "puppy-linux": {
+      "name": "Puppy Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "qubes-os": {
+      "name": "Qubes Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "raspberry-pi": {
+      "name": "Raspberry Pi",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "redhat-linux": {
+      "name": "Redhat Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "resurrection-remix-os": {
+      "name": "Resurrection Remix Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "rocky-linux": {
+      "name": "Rocky Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "safari": {
+      "name": "Safari",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "samsung-internet": {
+      "name": "Samsung Internet",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "tor-browser": {
+      "name": "Tor Browser",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "turnkey-linux": {
+      "name": "Turnkey Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "ubuntu": {
+      "name": "Ubuntu",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "ubuntu-linux": {
+      "name": "Ubuntu Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "ubuntu-linux-alt": {
+      "name": "Ubuntu Linux Alt",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "vivaldi": {
+      "name": "Vivaldi",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "void": {
+      "name": "Void",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "void-linux": {
+      "name": "Void Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "wayland": {
+      "name": "Wayland",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "wearos": {
+      "name": "Wearos",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "webkit": {
+      "name": "Webkit",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "x11": {
+      "name": "X11",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "xubuntu-linux": {
+      "name": "Xubuntu Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "zen-browser": {
+      "name": "Zen Browser",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "zorin-linux": {
+      "name": "Zorin Linux",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    },
+    "zorin-os": {
+      "name": "Zorin Os",
+      "keywords": [
+        "os",
+        "os",
+        "platforms",
+        "browsers"
+      ]
+    }
+  }
+}

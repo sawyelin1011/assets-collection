@@ -1,0 +1,526 @@
+{
+  "name": "Sport & Competitions",
+  "description": "65 brand icons — Sport & Competitions",
+  "icons": {
+    "ac-milan": {
+      "name": "Ac Milan",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "ajax": {
+      "name": "Ajax",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "al-ahly": {
+      "name": "Al Ahly",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "al-hilal": {
+      "name": "Al Hilal",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "al-nassr": {
+      "name": "Al Nassr",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "anderlecht": {
+      "name": "Anderlecht",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "arsenal": {
+      "name": "Arsenal",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "as-monaco": {
+      "name": "As Monaco",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "atalanta": {
+      "name": "Atalanta",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "atletico-madrid": {
+      "name": "Atletico Madrid",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "bayer-leverkusen": {
+      "name": "Bayer Leverkusen",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "bayern-munich": {
+      "name": "Bayern Munich",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "benfica": {
+      "name": "Benfica",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "besiktas": {
+      "name": "Besiktas",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "bologna": {
+      "name": "Bologna",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "borussia-dortmund": {
+      "name": "Borussia Dortmund",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "borussia-monchengladbach": {
+      "name": "Borussia Monchengladbach",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "bundesliga": {
+      "name": "Bundesliga",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "celta-vigo": {
+      "name": "Celta Vigo",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "champions-league": {
+      "name": "Champions League",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "chelsea": {
+      "name": "Chelsea",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "club-brugge": {
+      "name": "Club Brugge",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "conmebol": {
+      "name": "Conmebol",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "corinthians": {
+      "name": "Corinthians",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "cruz-azul": {
+      "name": "Cruz Azul",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "eintracht-frankfurt": {
+      "name": "Eintracht Frankfurt",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "eredivisie": {
+      "name": "Eredivisie",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "europa-league": {
+      "name": "Europa League",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "everton": {
+      "name": "Everton",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "fc-barcelona": {
+      "name": "Fc Barcelona",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "fc-porto": {
+      "name": "Fc Porto",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "fenerbahce": {
+      "name": "Fenerbahce",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "feyenoord": {
+      "name": "Feyenoord",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "fifa": {
+      "name": "Fifa",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "fiorentina": {
+      "name": "Fiorentina",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "galatasaray": {
+      "name": "Galatasaray",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "inter-milan": {
+      "name": "Inter Milan",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "juventus": {
+      "name": "Juventus",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "la-liga": {
+      "name": "La Liga",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "lazio": {
+      "name": "Lazio",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "leicester-city": {
+      "name": "Leicester City",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "liverpool": {
+      "name": "Liverpool",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "manchester-city": {
+      "name": "Manchester City",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "manchester-united": {
+      "name": "Manchester United",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "monterrey": {
+      "name": "Monterrey",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "newcastle-united": {
+      "name": "Newcastle United",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "premier-league": {
+      "name": "Premier League",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "psv-eindhoven": {
+      "name": "Psv Eindhoven",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "real-betis": {
+      "name": "Real Betis",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "real-madrid": {
+      "name": "Real Madrid",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "real-sociedad": {
+      "name": "Real Sociedad",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "river-plate": {
+      "name": "River Plate",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "sao-paulo": {
+      "name": "Sao Paulo",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "sevilla": {
+      "name": "Sevilla",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "shakhtar-donetsk": {
+      "name": "Shakhtar Donetsk",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "sporting-cp": {
+      "name": "Sporting Cp",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "torino": {
+      "name": "Torino",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "tottenham-hotspur": {
+      "name": "Tottenham Hotspur",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "udinese": {
+      "name": "Udinese",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "uefa": {
+      "name": "Uefa",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "vfb-stuttgart": {
+      "name": "Vfb Stuttgart",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "villarreal": {
+      "name": "Villarreal",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "west-ham": {
+      "name": "West Ham",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "wolverhampton": {
+      "name": "Wolverhampton",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    },
+    "wydad-casablanca": {
+      "name": "Wydad Casablanca",
+      "keywords": [
+        "sport",
+        "sport",
+        "competitions"
+      ]
+    }
+  }
+}
